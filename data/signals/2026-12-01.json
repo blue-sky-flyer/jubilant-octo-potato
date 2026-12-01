@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T11:51:01.987679+00:00",
+ "portwatch_chokepoints": {
+  "error": "{'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
+ },
+ "portwatch_ports": {
+  "error": "{'code': 499, 'message': 'Token Required', 'messageCode': 'GWM_0003', 'details': ['Token Required']}"
+ },
+ "tgju": {
+  "price_dollar_rl": {
+   "label": "USD/IRR open market",
+   "price": 2950210.0,
+   "day_change": "210",
+   "dp": 0.01,
+   "updated": "2026-12-01 12:50:34"
+  },
+  "price_eur": {
+   "label": "EUR/IRR open market",
+   "price": 3231600.0,
+   "day_change": "17,200",
+   "dp": 0.53,
+   "updated": "2026-12-01 15:20:28"
+  },
+  "crypto-tether-irr": {
+   "label": "Tether (USDT)/IRR",
+   "price": 2981360.0,
+   "day_change": "6,600",
+   "dp": 0.22,
+   "updated": "2026-12-01 15:20:29"
+  },
+  "geram18": {
+   "label": "Gold 18k, per gram (IRR)",
+   "price": 258998000.0,
+   "day_change": "1,145,000",
+   "dp": 0.44,
+   "updated": "2026-12-01 15:20:33"
+  },
+  "sekee": {
+   "label": "Emami gold coin (IRR)",
+   "price": 2623650000.0,
+   "day_change": "3,600,000",
+   "dp": 0.14,
+   "updated": "2026-12-01 15:20:27"
+  }
+ },
+ "ioda": {
+  "bgp": {
+   "last": 41697,
+   "min_24h": 41677,
+   "mean_24h": 41716.14166666667,
+   "mean_prior_6d": 41773.84939759036
+  },
+  "ping-slash24": {
+   "last": 11405,
+   "min_24h": 11337.333333333334,
+   "mean_24h": 11491.916666666666,
+   "mean_prior_6d": 11513.010324483777
+  }
+ },
+ "israel_alerts": {
+  "days": {
+   "2026-11-30": {
+    "alerts": {
+     "infiltration": 2
+    },
+    "localities": 2
+   }
+  },
+  "total_7d": 2,
+  "total_prior_7d": 1
+ },
+ "opensky": {
+  "Iran": 82,
+  "Gulf (KW/SA-east/QA/AE/OM)": 115,
+  "Israel/Lebanon": 16,
+  "Iraq": 10
+ },
+ "firms": {}
+}
