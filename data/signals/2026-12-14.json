@@ -1,0 +1,62 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T11:50:55.051857+00:00",
+ "portwatch_chokepoints": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (13600 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "portwatch_ports": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (13623 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "tgju": {
+  "price_dollar_rl": {
+   "label": "USD/IRR open market",
+   "price": 2872000.0,
+   "day_change": "13,000",
+   "dp": 0.45,
+   "updated": "2026-12-14 15:20:36"
+  },
+  "price_eur": {
+   "label": "EUR/IRR open market",
+   "price": 3096400.0,
+   "day_change": "65,600",
+   "dp": 2.12,
+   "updated": "2026-12-14 15:20:35"
+  },
+  "crypto-tether-irr": {
+   "label": "Tether (USDT)/IRR",
+   "price": 2919610.0,
+   "day_change": "16,880",
+   "dp": 0.58,
+   "updated": "2026-12-14 15:20:31"
+  },
+  "geram18": {
+   "label": "Gold 18k, per gram (IRR)",
+   "price": 250815000.0,
+   "day_change": "4,910,000",
+   "dp": 1.96,
+   "updated": "2026-12-14 15:20:34"
+  },
+  "sekee": {
+   "label": "Emami gold coin (IRR)",
+   "price": 2515500000.0,
+   "day_change": "46,600,000",
+   "dp": 1.85,
+   "updated": "2026-12-14 15:20:36"
+  }
+ },
+ "ioda": {
+  "error": "HTTPSConnectionPool(host='api.ioda.inetintel.cc.gatech.edu', port=443): Read timed out. (read timeout=40)"
+ },
+ "israel_alerts": {
+  "days": {},
+  "total_7d": 0,
+  "total_prior_7d": 2
+ },
+ "opensky": {
+  "Iran": 88,
+  "Gulf (KW/SA-east/QA/AE/OM)": 125,
+  "Israel/Lebanon": 19,
+  "Iraq": 10
+ },
+ "firms": {}
+}

@@ -1,53 +1,52 @@
 # Iran War Economic Impact Framework
-*Last updated by daily agent: 2026-12-13*
+*Last updated by daily agent: 2026-12-14*
 
 > **[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)**
 
 ---
 
-## Daily Briefing - 2026-12-13
+## Daily Briefing - 2026-12-14
 
-**Day 289 / Week 42.** The Houthis moved on Saturday from Saudi refining to Saudi *bypass* — Jeddah port and the East-West pipeline — in the same week PortWatch shows Yanbu loading nothing for a second consecutive week; the western escape route from Hormuz is being squeezed at both ends. Separately, Tehran's crypto dollar premium re-widened against a flat cash rate, which is the first crack in yesterday's rial story.
+**Day 290 / Week 42.** The rial has now appreciated on all three rails — cash, crypto and gold — for a second week, in the same fortnight Washington says Iranian oil income goes to zero; that is the sharpest narrative-versus-data contradiction currently open. Separately, the IRGC claimed five mined vessels and CENTCOM called it false in a one-line categorical denial, which tells you more about Iran's ordnance than about the strait.
 
 ### The calls — where the read moved
 
-**Q7 · Houthi front — the target set has shifted from refining capacity to the bypass system itself.**
-Saree declared Jeddah Islamic Port a legitimate target and ordered its evacuation on Dec 11 ([Riviera Dec 11](https://www.rivieramm.com/news-content-hub/iran-houthis-issue-fresh-attack-threats-in-hormuz-and-saudi-arabia-90858)); on Dec 12 the group claimed strikes on Jeddah **and the East-West pipeline** — the only non-Hormuz crude route ([Indian Express Dec 13](https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-bessent-tehran-khamenei-indian-sailors-hormuz-attack-oil-prices-today-11003332)). Riyadh has confirmed none of the port claims ([House of Saud Dec 10](https://houseofsaud.com/houthis-claim-jeddah-port-siege)), so treat them as claims. The measurable: **Yanbu King Fahd, zero calls and zero exports for a second week, against 17 calls and 638 kt in the same 2025 week** (PortWatch). Revealed preference is stronger than either: MBS cancelled the G20 to run national security ([AP Dec 10](https://apnews.com/article/saudi-crown-prince-g20-summit-houthis-dc815e9bf1d8f3872d8c4c37b4b868a1)). Confidence medium-high on the shift, low on the Yanbu zero. Changes on an Aramco loading confirmation.
+**Q3 · Capital flows — the depreciation has not merely stopped, it has reversed, and yesterday's "administered market" reading is withdrawn.**
+tgju prints **2,872,000 (−1% on Dec 7, −3.9% from the Nov 29 peak of 2,990,100)**, Tether **2,919,610 = +1.7% over cash, down from +2.6% yesterday**, and the whole gold complex lower: Emami **2,516M (−2.8% d/d)**, 18k gram **250.8M (−2.7%)**, coin/gram ratio 10.03, flat (tgju, agent arithmetic). All three rails moving the same way kills the administered-cash-market inference I floated yesterday — an administered rate does not drag the crypto premium down with it. Against this, FDD's Dec 9 framing of a collapsing rial near 3 million ([FDD/WSJ Dec 9](https://www.fdd.org/analysis/irans-regime-isnt-dead-but-neither-is-it-resilient)). Inference (medium): the likeliest driver is not optimism but import collapse — FX demand falling faster than FX supply. Confidence medium. Changes if cash breaks back above 2.95m.
 
-**Q1 · Flows — the ship-to-ship node is migrating east, and Washington is now trying to defend the one it already lost.**
-The US is weighing extending air defence over the **Fujairah anchorage** (Indian Express Dec 13) — precisely the cover CENTCOM declined to provide in Hormuz on Dec 9. Against that, Kochi cut anchorage and cargo fees **80% from Dec 1 for two years**, and Kpler counts ~12 STS transfers off Mumbai and the Gulf of Kutch in November versus a 15-peak in October ([Energy Connects/Bloomberg Dec 10](https://www.energyconnects.com/news/oil/2026/december/india-hopes-to-become-a-hub-for-ship-to-ship-transfers-of-oil)). PortWatch corroborates: **Sikka/Jamnagar 18 tanker calls and 547 kt exported, against 7 calls and 261 kt in the 2025 week (+110%)**. Inference (medium): the shuttle-plus-STS architecture is relocating ~1,000 miles east, locking in longer voyages and a wider Gulf discount. Hormuz arithmetic: 47k DWT/day across 0.4 visible tankers = **~117k DWT per hull, 2.1× the 55.6k 2025 average**. Confidence medium-high.
+**Q1 · Flows — the attack ledger is now mostly claims, and the one hard western-route datapoint says the bottleneck sat downstream of Yanbu.**
+UKMTO logs **two** confirmed strikes in four days: *Captain Leon* 15 nm NE of Khasab on Dec 11 — **the second hit on that hull since Nov 25** — and a tanker 11 nm NE of Limah at 00:05 UTC today, outbound, starboard, on fire, no casualties ([Seatrade Dec 13](https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims)). The IRGC claimed five mined vessels; CENTCOM: "This is FALSE… no ships have ever hit sea mines" in the lanes ([CENTCOM Dec 13](https://x.com/CENTCOM/status/2132199086862524743)). I believe CENTCOM — a mine strike generates owner and insurer reports, and none exist. Meanwhile Sidi Kerir, the Mediterranean outlet for Saudi crude, loaded its first cargo since Nov 30 on Dec 10 with ~18 empty tankers waiting ([Rigzone Dec 11](https://www.rigzone.com/news/wire/loading_resumes_at_key_med_port_for_saudi_crude-11-dec-2026-185296-article)). Inference (medium): the Yanbu zeros reflect a ten-day stall in the Red Sea–SUMED chain, not a terminal loss. Confidence medium-high.
 
-**Q3 · Capital flows — the convergence cracked; the free price is on the crypto rail, not in the cash market.**
-tgju prints **2,886,900 (−3% on Dec 6, +0.4% on yesterday)** but **Tether at 2,961,760, a +2.6% premium over cash** — against +1.9% yesterday and +0.2% on Nov 29. The Emami/18k-gram ratio is 10.05, flat: no coin hedging bid at all (tgju, agent arithmetic). Inference (medium): a widening crypto premium with a static cash rate reads as an administered cash market rather than genuine rial demand, which cuts against yesterday's reading that the marginal buyer is discounting the blockade's end. I am downgrading that inference, not withdrawing it; the honest statement remains that depreciation has stopped. Confidence medium. Changes if the Tether premium falls back under 1%, or the cash rate breaks 2.95m.
+**Q5 · US posture — each half of the decision chain is now pointing at the other.**
+Trump says the choice on strikes is up to Israel ([JPost Dec 14](https://www.jpost.com/international/article-918082)); Eisenkot is reported to have **declined to review the Israeli strike plans at all** ([VINnews Dec 13](https://vinnews.com/2026/12/13/report-eisenkot-refused-to-review-plans-for-israeli-strike-on-iran)) — single-sourced relay, logged not adopted — after a four-hour first security assessment dominated by Iran ([JPost Dec 13](https://www.jpost.com/israel-news/article-918058)). Delegation to a principal who will not read the plan is the weakest configuration this file has recorded. Against it: Kuwait's army reports fresh drone attacks and the IRGC claims it destroyed a radio-guidance centre at Ali Al Salem ([Al Jazeera Dec 14](https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase); [ABC Dec 14](https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone?id=138898700)) — the Gulf-base front reopens, but with no US casualties, the stated threshold is untouched. **Probability of a major US strike within 14 days cut ~10% → ~8%.**
 
-**Not moved today:** Q2 inside Iran (read unchanged since 12-11) · Q4 view from space (10-17) · Q5 US posture (12-12) · Q6 Israel (12-12) · Q8 Mecca pact (11-29) · Q9 diplomacy (12-09).
+**Not moved today:** Q2 inside Iran (read unchanged since 11-29) · Q4 view from space (10-17) · Q6 Israel (12-12) · Q7 Houthi front (12-13) · Q8 Mecca pact (11-29) · Q9 diplomacy (12-09).
 
 **Headlines the wires already have:**
-- Iran extends strikes on shipping to waters off Fujairah; second nationwide shutdown in four days over fuel and flu ([Indian Express Dec 13](https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-bessent-tehran-khamenei-indian-sailors-hormuz-attack-oil-prices-today-11003332))
-- Tehran says its air defences have been rebuilt ([Al Jazeera Dec 13](https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza))
-- Araghchi in Tripoli — first Iranian FM visit to Libya since 2011 ([Iran International Dec 13](https://www.iranintl.com/en/202612137110))
-- Chatham House sizes the Houthi campaign against Saudi economic symbols ([Time Dec 12](https://time.com/article/2026/12/12/red-sea-rising-the-houthi-challenge-to-saudi-arabia-the-gulf-and-global-shipping/))
+- Houthis claim strikes on East-West pipeline pumping station No. 9, Jeddah port and Riyadh's financial district ([Anadolu Dec 13](https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143))
+- Araghchi urges talks; Houthis fire four missiles at Marib ([Al Jazeera Dec 14](https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib))
+- Eisenkot's first meetings with Gofman and Zini end with no dismissal decision ([JPost Dec 12](https://www.jpost.com/israel-news/article-917943))
+- Kochi's 80% STS fee cut draws transfer business east of the Gulf of Oman ([Marine Insight Dec 11](https://www.marineinsight.com/india-ship-to-ship-oil-transfer-hub-kochi-kochi-port-cuts-sts-charges-80-percent))
 
-**Corrections:** Yesterday's Brent print ($85.50) was intraday. Friday's **settle was $84.77, WTI $77.20** — the lowest Brent settle since August ([financefeeds Dec 13](https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79)).
+**Market and flow readings (2026-12-14):**
+- **Brent $85.63** at 07:10 CET, +1.0% on Friday's $84.77 settle ([GOS/Yahoo Dec 14](https://globaloilshock.com/en/glossary/brent)); Friday's range 83.74–89.51 ([MarketWatch](https://www.marketwatch.com/investing/future/brn00?countrycode=uk)) — a $5.77 band on a single session: volatility is in the strait, not the level.
+- Rial, Tether and gold as above.
+- **Bab el-Mandeb: 1,380 transits in November, the highest month since December 2023** ([Lloyd's List via GOS Dec 10](https://globaloilshock.com/en/news/oil-price-week-50-2026)) = 46/day. The Red Sea is open to everyone except Saudi hulls.
+- PortWatch returned an API quota error this run, so the AIS chokepoint and port series did not refresh; today's flow read rests on UKMTO incidents and the Lloyd's monthly.
+- **Home Front alerts zero over seven days (prior 7: 2). Iranian civil ADS-B 88 aircraft against 63 a week ago, +40%** — a second high-80s print; the provincial shutdowns are not grounding aviation (Home Front alerts, OpenSky).
 
-**Market and flow readings (2026-12-13):**
-- **Brent $84.77 settle, futures shut until Sunday evening.** On an $80–85 inventory-implied base the war premium is ~$0–4.8.
-- **Hormuz, week to Dec 6:** 2.7 transits/day (prior 1.7), 0.4 tankers, **47k DWT/day, −97% vs 2025, +251% w/w**. Daily series 7/1/1/6/0/2/2 — one day with zero transits; the visibility is episodic, not a traffic curve (PortWatch).
-- **Rial 2,886,900; Tether premium +2.6%; Emami 2,589M, 18k gram 257.7M** (tgju).
-- **Home Front alerts zero over seven days (prior 7: 2). Iranian ADS-B 87 aircraft, against 93 a week ago** — a 6% fall, far short of what a genuine national shutdown would print (OpenSky, Home Front alerts).
+**Scenario update:** S1 2% / S2 33% / S3 44% / S4 12% / S5 9% — S3 +1, S2 −1. The Kuwait base attack reopens the Gulf-state footprint that had narrowed to shipping since late November; nothing on the US–Iran decision axis moved except further away from a decision.
 
-**Scenario update:** S1 2% / S2 34% / S3 43% / S4 12% / S5 9% — S3 +2, S2 −2. Nothing moved on the US–Iran axis; the Houthi extension to Jeddah and the East-West line, plus a Saudi crown prince who has cleared his diary for it, is a second front widening while the first is frozen.
-
-**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — the reported consideration of extending US air defence over the Fujairah anchorage; 14-day probability held at ~10%.
+**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — delegation of the strike choice to Israel, the reported Eisenkot refusal, the Kuwait drone attack and the CENTCOM mine denial; 14-day probability cut to ~8%.
 
 ---
 
 ## Model cross-check
 
-- **Strongest objection to the Q7 call:** I am treating a PortWatch zero as evidence while simultaneously saying the PortWatch Hormuz series is a broken floor. That is inconsistent on its face. The defence is that Yanbu's 2025 baseline (17 calls, 638 kt) shows the facility is normally captured, and that Bab el-Mandeb still prints 9.9 tankers/day at 313k DWT — meaning the regional AIS environment is not dark. Either Saudi Red Sea crude is loading at a terminal PortWatch does not name, or the Yanbu series has failed, or loadings genuinely stopped. I cannot discriminate today and have graded the Yanbu point low confidence accordingly.
-- **Against my own Q1 call:** Sikka's 547 kt is refinery product throughput, not STS, and India's November STS count (~12) is *below* October's 15 — so the migration thesis rests on a fee cut and an analyst quote, not on a rising transfer count. Medium confidence is the ceiling until Kpler prints a December number above 15.
-- **Unresolved from yesterday.** The prediction that Fujairah tonnage would fall sharply cannot be tested: PortWatch did not advance its port week (still 2026-11-28..12-04). The test rolls to the next print. The IEA-versus-Sentinel-2 dispute over Ras Tanura tank damage also remains open; today's Houthi claims against Jeddah and the pipeline are similarly unconfirmed by Riyadh, and the pattern of unverified claims is now large enough that the Q7 read should rest on Saudi output and export volumes, not on claimed hits.
-- **Watch for contradiction next run:** whether the Tether premium keeps widening while the cash rate holds (administered-market evidence); whether Yanbu prints non-zero; whether CENTCOM's redirection ledger passes ~176 (0.88/day since Dec 11); and whether Fujairah tanker calls fall below 25 now that the US is considering, but has not provided, air cover there.
+- **Strongest objection to the Q3 call:** a 1% weekly move is inside the noise of a thin, semi-legal market, and I am building a reversal thesis on two prints. The defence is that the move is corroborated across three independently quoted instruments and that the crypto premium — the one rail the central bank cannot set — narrowed rather than widened. But the import-collapse explanation and the blockade-expiry explanation produce the same price and I cannot discriminate between them today; the discriminator is Iranian import tonnage, which PortWatch failed to deliver this run.
+- **Against my own Q1 call:** Seatrade itself records OSINT scepticism of UKMTO's completeness, with satellite imagery suggesting at least three vessels burning over the weekend against UKMTO's one. If UKMTO is undercounting, my "claims exceed ordnance" read weakens — though it would not rescue the mine claim, which CENTCOM denies categorically and which would be the easiest of all attack types to evidence. Note also the Innovation Attorney's count of 21 southern-route attacks Oct 11–Dec 4 versus 16 in the preceding 225 days (0.38/day vs 0.07/day, a 5.4× acceleration) is a single-sourced analytical compilation and is not used above as fact.
+- **Resolved from yesterday:** the Tether premium did *not* keep widening — it fell 0.9pp — so the administered-market inference is withdrawn rather than carried. Yanbu could not be retested (PortWatch down). CENTCOM's redirection ledger did not print; the ~176 test rolls forward.
+- **Watch for contradiction next run:** whether Kuwait or CENTCOM attributes last night's drones to Iran, which would convert an Iranian claim into a confirmed state-on-state strike; whether the rial holds below 2.88m for a third consecutive print; whether Sidi Kerir sustains loadings, which would retire the Yanbu-zero puzzle entirely; and whether any owner or P&I club reports mine damage, which would invert the Q1 call.
 
 ---
 
@@ -58,31 +57,22 @@ tgju prints **2,886,900 (−3% on Dec 6, +0.4% on yesterday)** but **Tether at 2
 _Gemini cross-check unavailable this run (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=AQ.Ab8RN6KdSCgiNh7b3yz971lUzav4bY9gZdbaoWkP98OmUONUFw)._
 
 ### DeepSeek-V3
-- **Hormuz traffic interpretation:** You emphasize the episodic nature of transits (PortWatch's 7/1/1/6/0/2/2 daily sequence), but I'd argue the **zero-transit day (12-04)** is more significant than the aggregate rebound. This suggests total blockade enforcement remains possible, contradicting the "broken floor" narrative. The +251% w/w increase likely reflects convoy scheduling rather than sustained reopening.  
+- **Iranian economic collapse narrative vs. rial strength**: The data shows rial appreciation across cash, crypto, and gold markets (-1% weekly, -3.9% from peak) contradicts the "impending economic collapse" narrative (FDD/WSJ). This suggests either collapsing import demand or unreported FX inflows—neither aligns with blockade stress claims.
 
-- **Yanbu port activity:** The **zero exports/calls** at Yanbu King Fahd are striking, but I’d caution against overinterpreting this as purely Houthi-driven. PortWatch’s lag (latest data: 12-06) means we’re missing real-time reactions to the Dec 11 Jeddah threats. Alternative explanations (preemptive Saudi shutdowns, AIS spoofing) need equal weight.  
+- **CENTCOM's mine denial credibility gap**: While CENTCOM categorically denied Iranian claims of 5 mined tankers (CENTCOM Dec 13), the Innovation Attorney's documented acceleration of southern route attacks (0.38/day vs 0.07/day pre-Oct) suggests UKMTO underreporting may be masking real ordnance shortages. This contradiction in attack verification methods needs resolution.
 
-- **Tether premium:** The widening crypto-dollar gap (2.6%) is notable, but the **static gold ratios** (10.05 Emami/gram) suggest this isn’t a broad-based flight from the rial. More likely, it reflects targeted capital controls on crypto arbitrage rather than renewed panic. Your downgrade is justified, but the cash market’s stability still implies *some* demand for rials.  
-
-- **Houthi targeting:** The shift to bypass infrastructure (Jeddah, East-West pipeline) is clear, but the **lack of independent damage verification** (beyond Saudi cancellations) leaves room for deception. MBS’s G20 no-show could equally signal internal political tensions.  
-
-**Agree fully** on India’s STS migration (Kochi’s fee cut + Sikka’s tanker calls) and CENTCOM’s Fujairah dilemma.  
-
-*(149 words)*
+- **Houthi-Saudi escalation discrepancy**: Multiple Houthi claims of strikes on Jeddah port/East-West pipeline (Anadolu Dec 13) lack visual evidence, but Eagle Maritime notes Saudi avoidance of denials. This pattern matches earlier under-acknowledged strikes (e.g., Ras Tanura Nov 25), indicating possible intentional opacity in Saudi damage reporting.
 
 ### Qwen
-I disagree with Claude’s Q7 call that Houthi attacks on Jeddah port signal a strategic shift to choke the Red Sea bypass. The data shows no confirmed strike on Jeddah — only threats and unverified claims (Riviera, AA.com.tr). Meanwhile, Yanbu’s zero exports for two weeks (PortWatch) are consistent with prior disruptions and do not prove a new targeting doctrine. The real bottleneck is the *pipeline*, not the port: Saudi crude exports via Bab el-Mandeb remain high (313k DWT/day), and Jeddah’s role is largely LNG and imports, not crude. Claude conflates threat with effect. The Houthi campaign is psychological and symbolic — targeting infrastructure to pressure Riyadh politically — not an operational shift to halt oil flows. The 80% fee cut in Kochi (Energy Connects) reflects market adaptation, not a migration of flows away from the Red Sea. Confidence: low on Q7.
+I disagree with Claude’s Q3 call: the rial’s 1% weekly appreciation does not signal a reversal—it reflects collapsing import demand, not resilience. The Tether premium narrowing (from +2.6% to +1.7%) is consistent with FX scarcity, not confidence. FDD’s Dec 9 WSJ piece (cited by Claude) correctly frames the rial’s collapse as structural; this week’s move is a symptom of import paralysis, not stabilization. The gold and crypto moves are lagging indicators of the same liquidity crunch. Claude misreads direction: this is not a bottom—it’s a deflationary squeeze. Confidence: high. Contradiction missed: FDD’s “collapsing rial” thesis is being validated, not overturned.
 
 ### Llama 3.3
-I agree with the briefing overall, but I have a few queries and differences:
+I largely agree with the briefing. My differences are:
 
-* The Q7 call on the Houthi front seems strong, but I'm not convinced that the shift from refining capacity to the bypass system is a major escalation. The claims of strikes on Jeddah and the East-West pipeline are unverified, and Riyadh has not confirmed them.
-* The Q1 call on the ship-to-ship node migrating east seems plausible, but I'd like to see more evidence of the migration, such as an increase in STS transfers off Mumbai and the Gulf of Kutch.
-* The Q3 call on the convergence cracking, with the free price on the crypto rail, is interesting. However, I'm not sure if the widening Tether premium is a sign of an administered cash market or genuine rial demand.
-* I'd like to see more analysis on the US military posture and munitions, particularly the consideration of extending air defense over the Fujairah anchorage.
-* The scenario update seems reasonable, but I'd like to see more explanation for the probability shifts, particularly the increase in S3 and decrease in S2.
-
-Overall, I think the briefing provides a good overview of the current situation, but some of the calls could be strengthened with more evidence and analysis.
+* I think the rial's appreciation across all three rails (cash, crypto, and gold) could be driven by a combination of factors, including import collapse, blockade expiry, and market sentiment, rather than just one factor.
+* I believe the UKMTO's reporting of two confirmed strikes in four days may be undercounting, given satellite imagery suggesting at least three vessels burning over the weekend.
+* I think the probability of a major US strike within 14 days should be higher than 8%, considering the recent drone attacks and the IRGC's claims of destroying a radio-guidance center at Ali Al Salem.
+* I would like to see more evidence to support the claim that the Houthis' attacks on Saudi Arabia are escalating, as the current information seems to be based on claims rather than confirmed reports.
 
 
 *[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)*
