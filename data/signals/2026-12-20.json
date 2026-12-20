@@ -1,0 +1,913 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T11:51:07.293012+00:00",
+ "portwatch_chokepoints": {
+  "Strait of Hormuz": {
+   "latest_day": {
+    "date": "2026-12-13",
+    "portname": "Strait of Hormuz",
+    "n_total": 1,
+    "n_tanker": 0,
+    "n_container": 0,
+    "n_dry_bulk": 1,
+    "capacity_tanker": 0
+   },
+   "week": {
+    "days": 7,
+    "total_pd": 3.7142857142857144,
+    "tanker_pd": 1.7142857142857142,
+    "container_pd": 0.5714285714285714,
+    "tanker_dwt_pd": 9277.857142857143
+   },
+   "prior_week": {
+    "days": 7,
+    "total_pd": 2.7142857142857144,
+    "tanker_pd": 0.42857142857142855,
+    "container_pd": 0.2857142857142857,
+    "tanker_dwt_pd": 46713.0
+   },
+   "same_week_2025": {
+    "days": 7,
+    "total_pd": 56.285714285714285,
+    "tanker_pd": 31.714285714285715,
+    "container_pd": 8.428571428571429,
+    "tanker_dwt_pd": 1511538.7142857143
+   },
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "n_total": 8,
+     "n_tanker": 5,
+     "capacity_tanker": 7334
+    },
+    {
+     "date": "2026-12-08",
+     "n_total": 1,
+     "n_tanker": 0,
+     "capacity_tanker": 0
+    },
+    {
+     "date": "2026-12-09",
+     "n_total": 12,
+     "n_tanker": 6,
+     "capacity_tanker": 10927
+    },
+    {
+     "date": "2026-12-10",
+     "n_total": 1,
+     "n_tanker": 0,
+     "capacity_tanker": 0
+    },
+    {
+     "date": "2026-12-11",
+     "n_total": 1,
+     "n_tanker": 0,
+     "capacity_tanker": 0
+    },
+    {
+     "date": "2026-12-12",
+     "n_total": 2,
+     "n_tanker": 1,
+     "capacity_tanker": 46684
+    },
+    {
+     "date": "2026-12-13",
+     "n_total": 1,
+     "n_tanker": 0,
+     "capacity_tanker": 0
+    }
+   ]
+  },
+  "Bab el-Mandeb Strait": {
+   "latest_day": {
+    "date": "2026-12-13",
+    "portname": "Bab el-Mandeb Strait",
+    "n_total": 24,
+    "n_tanker": 6,
+    "n_container": 5,
+    "n_dry_bulk": 7,
+    "capacity_tanker": 340352
+   },
+   "week": {
+    "days": 7,
+    "total_pd": 26.285714285714285,
+    "tanker_pd": 6.714285714285714,
+    "container_pd": 5.714285714285714,
+    "tanker_dwt_pd": 357083.14285714284
+   },
+   "prior_week": {
+    "days": 7,
+    "total_pd": 30.0,
+    "tanker_pd": 9.857142857142858,
+    "container_pd": 5.428571428571429,
+    "tanker_dwt_pd": 312880.14285714284
+   },
+   "same_week_2025": {
+    "days": 7,
+    "total_pd": 25.714285714285715,
+    "tanker_pd": 9.571428571428571,
+    "container_pd": 3.5714285714285716,
+    "tanker_dwt_pd": 488106.14285714284
+   },
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "n_total": 29,
+     "n_tanker": 6,
+     "capacity_tanker": 341782
+    },
+    {
+     "date": "2026-12-08",
+     "n_total": 25,
+     "n_tanker": 9,
+     "capacity_tanker": 403565
+    },
+    {
+     "date": "2026-12-09",
+     "n_total": 28,
+     "n_tanker": 7,
+     "capacity_tanker": 400142
+    },
+    {
+     "date": "2026-12-10",
+     "n_total": 25,
+     "n_tanker": 8,
+     "capacity_tanker": 287044
+    },
+    {
+     "date": "2026-12-11",
+     "n_total": 19,
+     "n_tanker": 3,
+     "capacity_tanker": 32174
+    },
+    {
+     "date": "2026-12-12",
+     "n_total": 34,
+     "n_tanker": 8,
+     "capacity_tanker": 694523
+    },
+    {
+     "date": "2026-12-13",
+     "n_total": 24,
+     "n_tanker": 6,
+     "capacity_tanker": 340352
+    }
+   ]
+  },
+  "Suez Canal": {
+   "latest_day": {
+    "date": "2026-12-13",
+    "portname": "Suez Canal",
+    "n_total": 37,
+    "n_tanker": 11,
+    "n_container": 15,
+    "n_dry_bulk": 6,
+    "capacity_tanker": 566528
+   },
+   "week": {
+    "days": 7,
+    "total_pd": 42.57142857142857,
+    "tanker_pd": 12.571428571428571,
+    "container_pd": 14.571428571428571,
+    "tanker_dwt_pd": 540319.5714285715
+   },
+   "prior_week": {
+    "days": 7,
+    "total_pd": 47.57142857142857,
+    "tanker_pd": 14.571428571428571,
+    "container_pd": 16.571428571428573,
+    "tanker_dwt_pd": 488993.71428571426
+   },
+   "same_week_2025": {
+    "days": 7,
+    "total_pd": 39.285714285714285,
+    "tanker_pd": 14.428571428571429,
+    "container_pd": 9.142857142857142,
+    "tanker_dwt_pd": 690425.5714285715
+   },
+   "daily": [
+    {
+     "date": "2026-12-07",
+     "n_total": 40,
+     "n_tanker": 11,
+     "capacity_tanker": 517020
+    },
+    {
+     "date": "2026-12-08",
+     "n_total": 39,
+     "n_tanker": 14,
+     "capacity_tanker": 621541
+    },
+    {
+     "date": "2026-12-09",
+     "n_total": 51,
+     "n_tanker": 13,
+     "capacity_tanker": 421320
+    },
+    {
+     "date": "2026-12-10",
+     "n_total": 36,
+     "n_tanker": 9,
+     "capacity_tanker": 211435
+    },
+    {
+     "date": "2026-12-11",
+     "n_total": 41,
+     "n_tanker": 6,
+     "capacity_tanker": 454425
+    },
+    {
+     "date": "2026-12-12",
+     "n_total": 54,
+     "n_tanker": 24,
+     "capacity_tanker": 989968
+    },
+    {
+     "date": "2026-12-13",
+     "n_total": 37,
+     "n_tanker": 11,
+     "capacity_tanker": 566528
+    }
+   ]
+  }
+ },
+ "portwatch_ports": {
+  "Gulf loading (inside Hormuz)": {
+   "Ras Tanura (SA)": {
+    "week": {
+     "calls": 4,
+     "tanker_calls": 4,
+     "import_kt": 27.448,
+     "export_kt": 338.291,
+     "tanker_import_kt": 27.448,
+     "tanker_export_kt": 338.291
+    },
+    "prior_week": {
+     "calls": 2,
+     "tanker_calls": 2,
+     "import_kt": 56.272,
+     "export_kt": 17.22,
+     "tanker_import_kt": 56.272,
+     "tanker_export_kt": 17.22
+    },
+    "same_week_2025": {
+     "calls": 14,
+     "tanker_calls": 14,
+     "import_kt": 180.066,
+     "export_kt": 1174.446,
+     "tanker_import_kt": 180.066,
+     "tanker_export_kt": 1174.446
+    }
+   },
+   "Ras Laffan (QA)": {
+    "week": {
+     "calls": 1,
+     "tanker_calls": 1,
+     "import_kt": 0.0,
+     "export_kt": 4.289,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 4.289
+    },
+    "prior_week": {
+     "calls": 7,
+     "tanker_calls": 4,
+     "import_kt": 0.469,
+     "export_kt": 128.96,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 127.853
+    },
+    "same_week_2025": {
+     "calls": 28,
+     "tanker_calls": 24,
+     "import_kt": 2.084,
+     "export_kt": 1022.912,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 1022.438
+    }
+   },
+   "Jebel Ali (AE)": {
+    "week": {
+     "calls": 28,
+     "tanker_calls": 5,
+     "import_kt": 344.261,
+     "export_kt": 166.605,
+     "tanker_import_kt": 95.361,
+     "tanker_export_kt": 15.701
+    },
+    "prior_week": {
+     "calls": 29,
+     "tanker_calls": 5,
+     "import_kt": 561.126,
+     "export_kt": 320.926,
+     "tanker_import_kt": 130.921,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 160,
+     "tanker_calls": 26,
+     "import_kt": 2180.128,
+     "export_kt": 1521.136,
+     "tanker_import_kt": 382.966,
+     "tanker_export_kt": 66.043
+    }
+   },
+   "Kharg Island (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   }
+  },
+  "Bypass loading (outside Hormuz)": {
+   "Fujairah (AE)": {
+    "week": {
+     "calls": 36,
+     "tanker_calls": 22,
+     "import_kt": 381.031,
+     "export_kt": 554.579,
+     "tanker_import_kt": 218.336,
+     "tanker_export_kt": 315.25
+    },
+    "prior_week": {
+     "calls": 48,
+     "tanker_calls": 30,
+     "import_kt": 414.454,
+     "export_kt": 983.191,
+     "tanker_import_kt": 169.073,
+     "tanker_export_kt": 814.247
+    },
+    "same_week_2025": {
+     "calls": 80,
+     "tanker_calls": 72,
+     "import_kt": 641.004,
+     "export_kt": 1048.882,
+     "tanker_import_kt": 638.215,
+     "tanker_export_kt": 676.664
+    }
+   },
+   "Yanbu King Fahd (SA)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 15,
+     "tanker_calls": 13,
+     "import_kt": 76.191,
+     "export_kt": 440.492,
+     "tanker_import_kt": 29.046,
+     "tanker_export_kt": 386.042
+    }
+   }
+  },
+  "Iran Gulf ports": {
+   "Abadan (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bahregan (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bandar Abbas (IR)": {
+    "week": {
+     "calls": 4,
+     "tanker_calls": 4,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 3,
+     "tanker_calls": 2,
+     "import_kt": 0.548,
+     "export_kt": 0.572,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bandar Khomeini (IR)": {
+    "week": {
+     "calls": 3,
+     "tanker_calls": 1,
+     "import_kt": 96.157,
+     "export_kt": 7.561,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 4,
+     "tanker_calls": 0,
+     "import_kt": 123.869,
+     "export_kt": 8.798,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 11,
+     "tanker_calls": 0,
+     "import_kt": 483.245,
+     "export_kt": 63.761,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bandar Shahid Rajaee (IR)": {
+    "week": {
+     "calls": 3,
+     "tanker_calls": 2,
+     "import_kt": 5.826,
+     "export_kt": 2.896,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 5,
+     "tanker_calls": 3,
+     "import_kt": 1.278,
+     "export_kt": 1.568,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 15,
+     "tanker_calls": 2,
+     "import_kt": 78.234,
+     "export_kt": 101.034,
+     "tanker_import_kt": 8.009,
+     "tanker_export_kt": 4.399
+    }
+   },
+   "Bandar-E Pars Terminal (IR)": {
+    "week": {
+     "calls": 1,
+     "tanker_calls": 0,
+     "import_kt": 0.16,
+     "export_kt": 0.137,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 1,
+     "tanker_calls": 0,
+     "import_kt": 0.16,
+     "export_kt": 0.137,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 2,
+     "tanker_calls": 0,
+     "import_kt": 1.064,
+     "export_kt": 0.137,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bushehr (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 4,
+     "tanker_calls": 1,
+     "import_kt": 2.009,
+     "export_kt": 7.286,
+     "tanker_import_kt": 0.245,
+     "tanker_export_kt": 4.049
+    },
+    "same_week_2025": {
+     "calls": 5,
+     "tanker_calls": 1,
+     "import_kt": 45.776,
+     "export_kt": 1.079,
+     "tanker_import_kt": 41.23,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Chabahar (IR)": {
+    "week": {
+     "calls": 4,
+     "tanker_calls": 0,
+     "import_kt": 133.342,
+     "export_kt": 17.485,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 2,
+     "tanker_calls": 0,
+     "import_kt": 88.894,
+     "export_kt": 11.656,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Jask (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Khorramshahr (IR)": {
+    "week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 5,
+     "tanker_calls": 0,
+     "import_kt": 1.17,
+     "export_kt": 0.1,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Lavan (IR)": {
+    "week": {
+     "calls": 1,
+     "tanker_calls": 1,
+     "import_kt": 1.682,
+     "export_kt": 21.209,
+     "tanker_import_kt": 1.682,
+     "tanker_export_kt": 21.209
+    },
+    "prior_week": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 0,
+     "tanker_calls": 0,
+     "import_kt": 0.0,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   }
+  },
+  "Iran Caspian ports": {
+   "Amirabad Port (IR)": {
+    "week": {
+     "calls": 5,
+     "tanker_calls": 0,
+     "import_kt": 3.094,
+     "export_kt": 0.757,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 11,
+     "tanker_calls": 2,
+     "import_kt": 12.701,
+     "export_kt": 2.065,
+     "tanker_import_kt": 5.306,
+     "tanker_export_kt": 0.548
+    },
+    "same_week_2025": {
+     "calls": 3,
+     "tanker_calls": 0,
+     "import_kt": 2.708,
+     "export_kt": 0.0,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Bandar-e Anzali (IR)": {
+    "week": {
+     "calls": 9,
+     "tanker_calls": 0,
+     "import_kt": 4.403,
+     "export_kt": 1.035,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "prior_week": {
+     "calls": 8,
+     "tanker_calls": 0,
+     "import_kt": 4.403,
+     "export_kt": 1.035,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 2,
+     "tanker_calls": 0,
+     "import_kt": 0.55,
+     "export_kt": 0.167,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   },
+   "Nowshahr Port (IR)": {
+    "week": {
+     "calls": 11,
+     "tanker_calls": 4,
+     "import_kt": 12.749,
+     "export_kt": 3.568,
+     "tanker_import_kt": 7.208,
+     "tanker_export_kt": 2.921
+    },
+    "prior_week": {
+     "calls": 8,
+     "tanker_calls": 1,
+     "import_kt": 5.539,
+     "export_kt": 0.646,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    },
+    "same_week_2025": {
+     "calls": 4,
+     "tanker_calls": 0,
+     "import_kt": 3.587,
+     "export_kt": 0.184,
+     "tanker_import_kt": 0.0,
+     "tanker_export_kt": 0.0
+    }
+   }
+  },
+  "Destination refineries": {
+   "Sikka/Jamnagar (IN)": {
+    "week": {
+     "calls": 13,
+     "tanker_calls": 13,
+     "import_kt": 5.059,
+     "export_kt": 476.367,
+     "tanker_import_kt": 5.059,
+     "tanker_export_kt": 476.367
+    },
+    "prior_week": {
+     "calls": 19,
+     "tanker_calls": 18,
+     "import_kt": 43.867,
+     "export_kt": 499.141,
+     "tanker_import_kt": 43.867,
+     "tanker_export_kt": 485.614
+    },
+    "same_week_2025": {
+     "calls": 8,
+     "tanker_calls": 7,
+     "import_kt": 24.844,
+     "export_kt": 286.497,
+     "tanker_import_kt": 24.24,
+     "tanker_export_kt": 286.394
+    }
+   },
+   "Ningbo (CN)": {
+    "week": {
+     "calls": 323,
+     "tanker_calls": 66,
+     "import_kt": 7769.768,
+     "export_kt": 7355.361,
+     "tanker_import_kt": 1370.328,
+     "tanker_export_kt": 173.487
+    },
+    "prior_week": {
+     "calls": 353,
+     "tanker_calls": 83,
+     "import_kt": 5836.861,
+     "export_kt": 7697.677,
+     "tanker_import_kt": 1280.004,
+     "tanker_export_kt": 240.592
+    },
+    "same_week_2025": {
+     "calls": 417,
+     "tanker_calls": 104,
+     "import_kt": 9002.565,
+     "export_kt": 6790.59,
+     "tanker_import_kt": 2316.271,
+     "tanker_export_kt": 295.352
+    }
+   },
+   "Ulsan (KR)": {
+    "week": {
+     "calls": 231,
+     "tanker_calls": 176,
+     "import_kt": 1518.796,
+     "export_kt": 996.694,
+     "tanker_import_kt": 1399.72,
+     "tanker_export_kt": 949.868
+    },
+    "prior_week": {
+     "calls": 245,
+     "tanker_calls": 184,
+     "import_kt": 1864.932,
+     "export_kt": 957.495,
+     "tanker_import_kt": 1704.342,
+     "tanker_export_kt": 893.977
+    },
+    "same_week_2025": {
+     "calls": 184,
+     "tanker_calls": 136,
+     "import_kt": 1678.153,
+     "export_kt": 747.259,
+     "tanker_import_kt": 1515.537,
+     "tanker_export_kt": 664.184
+    }
+   }
+  },
+  "iran_split": {
+   "caspian": 25,
+   "gulf": 16,
+   "caspian_2025": 9,
+   "gulf_2025": 38
+  }
+ },
+ "tgju": {
+  "price_dollar_rl": {
+   "label": "USD/IRR open market",
+   "price": 2898300.0,
+   "day_change": "23,300",
+   "dp": 0.81,
+   "updated": "2026-12-20 15:20:41"
+  },
+  "price_eur": {
+   "label": "EUR/IRR open market",
+   "price": 3125600.0,
+   "day_change": "32,200",
+   "dp": 1.04,
+   "updated": "2026-12-20 15:20:42"
+  },
+  "crypto-tether-irr": {
+   "label": "Tether (USDT)/IRR",
+   "price": 2913020.0,
+   "day_change": "620",
+   "dp": 0.02,
+   "updated": "2026-12-20 15:20:37"
+  },
+  "geram18": {
+   "label": "Gold 18k, per gram (IRR)",
+   "price": 250480000.0,
+   "day_change": "1,547,000",
+   "dp": 0.62,
+   "updated": "2026-12-20 15:20:42"
+  },
+  "sekee": {
+   "label": "Emami gold coin (IRR)",
+   "price": 2498350000.0,
+   "day_change": "18,250,000",
+   "dp": 0.73,
+   "updated": "2026-12-20 15:20:41"
+  }
+ },
+ "ioda": {
+  "bgp": {
+   "last": 41378,
+   "min_24h": 41235.5,
+   "mean_24h": 41390.461805555555,
+   "mean_prior_6d": 41427.666666666664
+  },
+  "ping-slash24": {
+   "last": 11108,
+   "min_24h": 10847.666666666666,
+   "mean_24h": 11465.145833333334,
+   "mean_prior_6d": 11382.951557093425
+  }
+ },
+ "israel_alerts": {
+  "days": {},
+  "total_7d": 0,
+  "total_prior_7d": 0
+ },
+ "opensky": {
+  "Iran": 85,
+  "Gulf (KW/SA-east/QA/AE/OM)": 131,
+  "Israel/Lebanon": 27,
+  "Iraq": 11
+ },
+ "firms": {}
+}
