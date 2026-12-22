@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T11:50:57.786231+00:00",
+ "portwatch_chokepoints": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (57362 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "portwatch_ports": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (57434 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "tgju": {
+  "price_dollar_rl": {
+   "label": "USD/IRR open market",
+   "price": 2895800.0,
+   "day_change": "5,100",
+   "dp": 0.18,
+   "updated": "2026-12-22 15:20:33"
+  },
+  "price_eur": {
+   "label": "EUR/IRR open market",
+   "price": 3107600.0,
+   "day_change": "3,100",
+   "dp": 0.1,
+   "updated": "2026-12-22 15:20:28"
+  },
+  "crypto-tether-irr": {
+   "label": "Tether (USDT)/IRR",
+   "price": 2902700.0,
+   "day_change": "1,770",
+   "dp": 0.06,
+   "updated": "2026-12-22 15:20:33"
+  },
+  "geram18": {
+   "label": "Gold 18k, per gram (IRR)",
+   "price": 249898000.0,
+   "day_change": "1,949,000",
+   "dp": 0.78,
+   "updated": "2026-12-22 15:20:33"
+  },
+  "sekee": {
+   "label": "Emami gold coin (IRR)",
+   "price": 2520450000.0,
+   "day_change": "1,850,000",
+   "dp": 0.07,
+   "updated": "2026-12-22 15:20:33"
+  }
+ },
+ "ioda": {
+  "bgp": {
+   "last": 41388,
+   "min_24h": 41370.833333333336,
+   "mean_24h": 41380.76388888889,
+   "mean_prior_6d": 41408.303819444445
+  },
+  "ping-slash24": {
+   "last": 11003,
+   "min_24h": 10948,
+   "mean_24h": 11319.736111111111,
+   "mean_prior_6d": 11403.449074074075
+  }
+ },
+ "israel_alerts": {
+  "days": {
+   "2026-12-22": {
+    "alerts": {
+     "rockets/missiles": 1,
+     "hostile aircraft/UAV": 1
+    },
+    "localities": 2
+   }
+  },
+  "total_7d": 2,
+  "total_prior_7d": 0
+ },
+ "opensky": {
+  "Iran": 71,
+  "Gulf (KW/SA-east/QA/AE/OM)": 109,
+  "Israel/Lebanon": 22,
+  "Iraq": 9
+ },
+ "firms": {}
+}
