@@ -1,54 +1,55 @@
 # Iran War Economic Impact Framework
-*Last updated by daily agent: 2026-12-23*
+*Last updated by daily agent: 2026-12-24*
 
 > **[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)**
 
 ---
 
-## Daily Briefing - 2026-12-23
+## Daily Briefing - 2026-12-24
 
-**Day 299 / Week 43.** Mar-a-Lago produced the opposite of an authorisation — Trump said he has no immediate plans to strike Iran and does not think Netanyahu would have gone without the US — while Brent, which had spiked 3.6% on the shipping campaign, gave back nearly 2% on that single sentence. The price now carries the strike premium, not the flow premium, and that is the trade.
+**Day 300 / Week 43.** PortWatch returned after four blank runs and the restored series says the opposite of what the strait count implies: destination refineries took 54% more tonnage than the same 2025 week while AIS-visible Hormuz tanker DWT ran at 2.9% of it. The flow is there; the instrument that is supposed to see it is blind.
 
 ### The calls — where the read moved
 
-**Q5 · US posture — the decision forum met and closed the window; the oil market repriced on the words, not on the hulls.**
-Trump, hosting Eisenkot, said he has **no immediate plans to strike Iran**, that a Saudi–Israel deal is close, and that he does not think Netanyahu would have attacked without Washington ([Times of Israel, Dec 23](https://www.timesofisrael.com/trump-answers-questions-on-iran-syria-us-aid-and-netanyahus-street-protests-eisenkot-silent-after-brief-statement/)); Al Jazeera reads the two as aligned on stepping back ([Dec 23](https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting)). Arithmetic: Brent settled **+3.6% at $93.90** Tuesday on the shipping wave ([WSJ, Dec 22](https://www.wsj.com/business/energy-utilities-roundup-market-talk-f4f6f71c)), then **−1.9% to $92.13** on the Mar-a-Lago line ([OilPrice, Dec 23](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html)). Thirteen ships were hit Dec 14–20 and the price still fell: the marginal barrel is priced off US escalation risk, not off tanker casualties. 14-day strike probability cut **6% → 4%**. Medium-high. Changes on a published execution order or a third deck.
+**Q1 · Flows — raise the working estimate from 60% to 65–70%, and treat Yanbu as permanently dark.**
+Hormuz tanker DWT 43k/day against 1.49M in the 2025 week = **2.9%** (PortWatch). Against that, Sikka/Jamnagar logged **15 tanker calls vs 4** in the 2025 week and 562 kt of exports vs 190; Ningbo imports 9,381 vs 6,473 kt; Ulsan 2,062 vs 945. Summed, the three destination hubs are **+54% on 2025** (agent arithmetic). Two commercial instruments agree: Kpler puts Hormuz at **11.7 mb/d, ~68% of pre-war** ([PiQ citing Kpler, Dec 21](https://piqmarkets.com/story/iran-s-irgc-says-two-more-tankers-hit-mines-in-strait-of-hormuz)); Vortexa puts Gulf clean products at **4.7 mb/d on Dec 19, 75% of the 6.3 mb/d pre-war** ([Vortexa, Dec 22](https://www.vortexa.com/insights/mideast-gulf-clean-product-export)). Ynet's 60% is the low bound. The qualifier: Yanbu has averaged **≤0.1 calls/day since August against 3.5 pre-crisis** ([hormuz.now, Dec 22](https://hormuz.now/ports/yanbu)) — the Red Sea bypass contributes nothing, so all of it runs through the STS boxes Iran is hitting. Medium. Changes on a Kpler print below 9 mb/d.
 
-**Q1 · Flows — the blockade ledger moved for the first time in nine days, and it moved on the Iranian side of the trade.**
-CENTCOM: **175 redirected, eight disabled**, after striking the Panama-flagged M/V *Ken G* out of Bandar Abbas ([CENTCOM, Dec 21/22](https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman)). One redirection and one disabling in two days — redirections still ~0.4/day, but disablings have gone from seven in five months to eight, i.e. the enforcement effort is shifting from turning hulls to breaking them. Against it, Ynet reports US escort restored Hormuz oil flows to **85% of pre-war**, then Iran's widened targeting pushed it back to **60%** ([Ynet, Dec 19](https://www.ynetnews.com/article/r1qq1fezql)). That −25pp is the first quantified cost of the anchorage campaign and is roughly consistent with BBC Verify's record **13 vessels struck Dec 14–20** ([BBC, Dec 21](https://www.bbc.com/news/articles/cmn002vzxyg9o)). I take 60% as the working flow estimate; it sits between Vortexa's November 18.4 mb/d and nothing PortWatch publishes. Medium.
+**Q2 · Inside Iran — the shutdown is a weekly instrument that closes at most a quarter of the deficit.**
+Dec 22 was the **third nationwide shutdown of December**, after Dec 9 and Dec 12 ([BBC via Yahoo, Dec 22](https://www.yahoo.com/news/world/articles/iran-wakes-third-national-shutdown-042408029.html)). Interior Ministry spokesman Ali Zeinivand puts the daily gas deficit at **130 mcm** with 11 provinces at risk, and closing schools and offices at **20–30 mcm/day** ([Worthy News via KLZ, Dec 23](https://www.klzradio.com/for-freedom-and-truth/2026/12/23/irans-energy-crisis-third-nationwide-shutdown)). Agent arithmetic: that is **15–23% of the gap** — which is why it repeats, and why parliament expects shortages into March. Public working hours are cut to five a day to year-end; the Statistical Centre reports **GDP −10.8% y/y** for Mar 21–Sep 22. S&P Global shipping data independently confirms the northern re-plumbing: November Caspian calls **more than doubled y/y**, ~40 ships waiting daily, six times a year earlier ([Japan Times, Dec 22](https://www.japantimes.co.jp/news/2026/12/22/world/politics/iran-caspian-trade-us-blockade)) — matching this week's Caspian 28 vs Gulf 18 (PortWatch). Confidence high on the constraint.
 
-**Q2 · Inside Iran — the energy constraint has escalated from schools to the state itself.**
-Iran shut **all government offices and state institutions nationwide on Tuesday Dec 22** to conserve gas, announced by state TV on Dec 20; Hamadan has moved primary classes to the evening after daytime power and internet cuts ([Oklahoma Energy Today, Dec 22](https://okenergytoday.com/2026/12/energy-briefs-u-s-attack-killed-4-in-iran-while-irans-energy-crisis-is-deepening); [TRT, Dec 22](https://www.facebook.com/trtworld/videos/iran-government-to-shut-to-conserve-fuel-amid-economic-hardship/1467976822171856)). Inference (medium-high): a one-day national administrative shutdown is a load-shedding measure of last resort — it implies the gas deficit can no longer be met by closing schools in 25 provinces alone. Yet IODA shows **11,522 reachable /24s against an 11,388 six-day mean (+1.2%)** and BGP flat (IODA) — the grid is rationing without a connectivity collapse, so this is managed scarcity, not systemic failure. Changes on an IODA print >10% below mean.
+**Q3 · Capital — the sovereign's crypto treasury was destroyed and the retail rail did not notice.**
+On Dec 17 Tether burned **474,308,844 USDT** across six TRON wallets a US court found belong to the **Central Bank of Iran**, under a Nov 23 SDNY execution order in *Benson v. Islamic Republic of Iran* ([Blockchain Reporter, Dec 20](https://blockchainreporter.net/tether-burns-474m-usdt-iran-central-bank)). Every Tehran print since has been sub-1% over cash, including today's **+0.3%**. Inference (medium): the state's stablecoin pool and the bazaar's are separate books — a half-billion-dollar sovereign write-off produced no retail scarcity premium, which argues the domestic USDT market is funded by resident flows, not by the central bank. It also prices the enforcement channel: $474m is roughly half a month of the $1bn/month Bloomberg Economics puts on the blockade's cost. Changes on a premium above 4% while cash holds.
 
-**Not moved today:** Q3 capital flows · Q4 view from space · Q6 Israel · Q7 Saudi front · Q8 Mecca pact · Q9 diplomacy — reads unchanged since 12-14, 10-17, 12-15, 12-17, 11-29 and 12-17.
+**Not moved today:** Q4 view from space · Q5 US posture · Q6 Israel · Q7 Saudi front · Q8 Mecca pact · Q9 diplomacy — reads unchanged since 10-17, 12-23, 12-15, 12-17, 11-29 and 12-17.
 
 **Headlines the wires already have:**
-- Eisenkot tells Haaretz he was never informed of Netanyahu's written strike order ([Haaretz, Dec 22](https://www.haaretz.com/israel-news/israel-security/2026-12-22/ty-article/.premium/eisenkot-contradicts-netanyahu-on-iran-i-wasnt-told-of-order-to-ready-strike/000001a2-9b56-d738-adb7-ff7ecc440000))
-- Chinese and Indian refiners refuse to sign 2027 Gulf term contracts without no-penalty cancellation clauses ([IntelliNews, Dec 21](https://www.intellinews.com/china-india-refiners-seek-more-flexibility-in-2027-gulf-crude-contracts))
-- Houthi drone hits the Khazeen LPG facility at Jeddah hours after a Red Sea port threat ([Al Jazeera, Dec 20](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility))
-- Turkey and Saudi Arabia explore joint production of fighter jets and drones ([Turkish Minute, Dec 23](https://www.turkishminute.com/2026/12/23/turkey-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones))
+- Iran says the US drone strike at Al-Batha that killed three Quds Force officers "will not go unanswered" ([GV Wire/Reuters, Dec 22](https://gvwire.com/2026/12/22/iran-says-attack-that-killed-iranians-in-iraq-will-not-go-unanswered))
+- US approves a $12bn ballistic-missile warning and satcom package for Saudi Arabia ([Euronews, Dec 23](https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu))
+- Over 2,500 trucks and LPG bowsers stranded as the Ramdan and Taftan crossings close ([Profit/Pakistan Today, Dec 22](https://profit.pakistantoday.com.pk/2026/12/22/over-2500-goods-vehicles-stranded-at-pakistan-iran-border-as-crossing-closures-threaten-huge-trade-losses))
+- Jazan pier strike kills a Filipino worker; port operations unaffected ([FXBrokerTrust, Dec 21](https://www.fxbrokertrust.com/insights/houthi-attack-on-saudi-red-sea-port-keeps-brent-near-90))
 
-**Corrections:** The Dec 22 standing entry attributed the halt on Netanyahu's Dec 9 order to an unattributed "chief of staff balk." Channel 12 now dates it: CENTCOM's Cooper told Netanyahu on the morning of Dec 10 that the US would not attack imminently, after which **Zamir declined to put the system in gear** and sent a confidential memo — "Joint with CENTCOM — the Americans are opposed" ([Times of Israel, Dec 22](https://www.timesofisrael.com/liveblog_entry/report-netanyahu-ordered-idf-to-prepare-to-attack-iran-without-us-zamir-scuttled-plan-after-centcom-opposition)). The brake was American, relayed through the Israeli General Staff — not an institutional Israeli refusal.
+**Corrections:** Yesterday's Q2 call framed the Dec 22 closure as a first nationwide shutdown and "an escalation from the school system to the state." It was the third in fourteen days. The escalation framing is withdrawn; the correct reading is a recurring rationing instrument with a measurable and insufficient yield.
 
-**Market and flow readings (2026-12-23):**
-- Brent **$92.13 (−1.9%)**, WTI $83.00; gold $3,602 spot, a three-week low, with an 83% market-implied January Fed hike ([CNBC, Dec 23](https://www.cnbc.com/2026/12/23/gold-price-today-federal-reserve-metals.html)). Oil is now an inflation input lifting yields, not a safe-haven trigger.
-- Rial **2,895,000** (flat on Dec 22's 2,895,800); Tether 2,902,880 = **+0.27% over cash**, a fourth sub-1% print — the cash-convergence reading is now the settled one. Emami 2,523M, 18k gram 250.4M → coin/gram **10.08** (tgju).
-- Civil ADS-B **84 aircraft**, back to the Dec 15 level and the week-ago print, confirming 58 and 71 as snapshot noise (OpenSky). Home Front alerts: zero new since the Dec 22 pair.
-- PortWatch chokepoint and port queries returned the quota error for a third consecutive run (PortWatch).
+**Market and flow readings (2026-12-24):**
+- Brent front-month (Feb) **$87.76 pre-market, −0.78%**, previous close $88.45; five-day **−2.12%**; 50-day average $97.44 ([Yahoo Finance, Dec 24](https://uk.finance.yahoo.com/quote/BZ%3DF)). From Tuesday's $93.90 settle that is **−5.8% in two sessions** — the shipping-wave spike is fully unwound and then some.
+- Hormuz **3.7 transits/day, 0.6 tankers, 43k DWT/day**; tanker DWT **+361% w/w** on 1.7→0.6 tanker calls, i.e. ~72k DWT per hull against ~5.5k the prior week — consolidation into few large transits (PortWatch, agent arithmetic).
+- Suez tanker DWT **630k/day** against Bab el-Mandeb's **345k**: inference (medium) that roughly half of Suez tanker tonnage never reaches the Bab and is Mediterranean–Red Sea short-haul, not Asia–Europe through traffic (PortWatch).
+- Rial **2,892,900** (+1% vs Dec 17, marginally firmer than Dec 23); Emami 2,520M, 18k gram 249.3M → coin/gram **10.11** (tgju).
+- IODA **11,012 reachable /24s vs an 11,392 six-day mean (−3.3%)**, 24h min 10,864 — first negative print in a week, well inside the 10% threshold. Iran civil ADS-B **98**, up from 89 a week ago (IODA, OpenSky).
 
-**Scenario update:** S1 3% / S2 34% / S3 44% / S4 10% / S5 9% — S3 −2pp to S1/S2. A principal-level "no immediate plans," delivered alongside a Saudi normalisation line and with the Israeli premier silent beside him, is the clearest de-escalation signal since the Dec 11 deferral; it does nothing about the shipping campaign, which is why S2 rather than S1 takes most of it.
+**Scenario update:** S1 3% / S2 33% / S3 45% / S4 10% / S5 9% — S3 +1pp from S2. A US strike killing Iranian officers in a third country inside the same 48 hours as "no immediate plans," with Tehran promising an answer, is a live retaliation vector that the Mar-a-Lago language does not cover.
 
-**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — the Mar-a-Lago outcome, the *Ken G* disabling and the 175/8 ledger, and the Zamir/Cooper correction.
+**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — the Al-Batha strike and Iranian retaliation pledge, and the $12bn Saudi early-warning sale alongside the $9bn PAC-3 MSE package.
 
 ---
 
 ## Model cross-check
 
-- **Strongest objection to the Q5 call:** "no immediate plans" is the weakest possible commitment, repeated by a president who said on Dec 21 that the US needs a bill letting it "finish the job in Iran," and a two-day oil move in thin holiday trade is not evidence of a repricing. Partly accepted — WSJ itself warns volumes are thin and news moves prices "erratically." What survives is the direction and the asymmetry: 13 ships struck in a week produced +3.6%, one sentence produced −1.9%, and that ratio is the information. The falsifier is Brent back above $94 without a new US statement.
-- **Against the Q1 call:** Ynet's 85%→60% is a single outlet with no stated methodology, and it contradicts the BBC's own line that transit counts and crude flows have "not yet been significantly impacted." Both are in the pack and they disagree. I have adopted 60% as a working estimate rather than a measurement, and flagged that the BBC's count is of *transits* while Ynet's is of *volume* — consolidation into fewer, fuller hulls (the Dec 17 Fujairah arithmetic) reconciles them only partially.
-- **Against the Q2 call:** a one-day office closure may be ordinary winter gas management in a country that has rationed every winter, not an escalation. Conceded as possible; the discriminator is whether it repeats within the week.
-- **Resolved from yesterday:** the ADS-B artefact is closed (84). The Jask question is unresolved — CENTCOM published a *Ken G* release on Dec 21–22 and said nothing about Jask, which after 72 hours I read as a non-confirmation rather than a denial.
-- **Watch for contradiction next run:** whether a second nationwide Iranian shutdown is ordered; whether the redirection series resumes above 0.5/day; and whether any readout of the Mar-a-Lago meeting contains a condition attached to the "no immediate plans."
+- **Strongest objection to the Q1 call:** the destination-port comparison is contaminated. Ningbo and Ulsan take crude from everywhere, so a +54% week against 2025 may be Atlantic Basin and Russian barrels substituting for Gulf ones, not dark Gulf flow. Partly accepted — that is why the call rests on Kpler's 11.7 mb/d and Vortexa's 4.7 mb/d, which are origin-tagged, and uses the port series only to show the strait count cannot be read as volume. The falsifier is a Kpler December print below 9 mb/d, which would make Ynet's 60% right and mine wrong.
+- **Against the Q2 call:** 20–30 mcm is the yield attributed to *schools and offices*; the full shutdown day also idles industry, so the true saving may be larger and the "15–23%" understates it. Conceded. The point that survives is directional: three closures in fourteen days is a system that cannot clear its deficit with administrative measures, and the officials themselves forecast shortages into March.
+- **Against the Q3 call:** the absence of a premium move may simply mean the burn was not reported inside Iran, or that the wallets were already frozen and economically dead before Dec 17 — in which case nothing was destroyed that anyone was trading. The second reading is plausible: four of the six wallets were OFAC-designated in April and July. Logged; the inference is held at medium.
+- **Resolved from yesterday:** PortWatch is restored, so the three-run data gap is closed. The Jask claim remains non-confirmed at six days.
+- **Watch for contradiction next run:** whether a fourth nationwide shutdown lands before Dec 31; whether Hormuz tanker calls recover above 1/day or the consolidation into ~72k-DWT hulls holds; and whether Iran's promised answer to Al-Batha arrives against a US installation or against shipping.
 
 ---
 
@@ -59,26 +60,53 @@ Iran shut **all government offices and state institutions nationwide on Tuesday 
 _Gemini cross-check unavailable this run (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=AQ.Ab8RN6KdSCgiNh7b3yz971lUzav4bY9gZdbaoWkP98OmUONUFw)._
 
 ### DeepSeek-V3
-- **Q5 Escalation Risk:** I would assign a higher probability (6-8%) to near-term US strikes, given Trump's history of mixed signals and the unresolved IRGC retaliation threat for the Iraq drone strike (Al Jazeera, Dec 23). The oil price drop could reflect thin holiday trading rather than a structural repricing.
+- **Q1 Flows:** I disagree with the 65-70% estimate. The +54% destination refinery imports could reflect stockpiling or rerouted non-Gulf crude (e.g., Russia/Atlantic). Kpler's 11.7 mb/d includes non-Hormuz Gulf loading (Yanbu, Iraq). PortWatch's 3.7 total transits/day (vs 48 pre-war) aligns better with Windward's 12 transits on Dec 17 (14% of normal). The extreme divergence between transit counts and refinery data suggests AIS manipulation, not just darkness. (Sources: PortWatch, Strait of Hormuz SITREP Dec 18)
 
-- **Q1 Flow Estimates:** The 60% pre-war volume claim (Ynet) seems overstated given the BBC's contradictory data on unimpeded transits. I'd use a more conservative 40-50% range until Vortexa/Kpler data becomes available. The *Ken G* strike suggests enforcement is escalating, not stabilizing.
+- **Q3 Capital:** The stable Tether premium likely reflects retail crypto markets' isolation from state finances, but the lack of reaction could also mean the burned wallets were already frozen/sanctioned (4/6 were OFAC-listed by July). More telling is the rial's stability (+1% week/week) despite the $474M hit - suggests the blockade, not crypto enforcement, remains the primary pressure. (Sources: Blockchain Reporter, tgju)
 
-- **Q2 Energy Crisis:** The government office closure may be performative rather than critical—Iran's gold/rial stability (tgju) and flat IODA metrics don't yet indicate systemic collapse. The school timing shifts in Hamadan are more telling of long-term strain.
+- **Missing Contradiction:** Claude underweights the Pakistan border closures' impact. With 2,500 trucks stranded at Taftan/Ramdan (vs 1,200 mango/rice trucks in June), this disrupts a critical land corridor compensating for the naval blockade. Caspian trade can't offset this. (Source: Profit by Pakistan Today, Dec 22) 
 
-- **Diplomacy Omission:** Claude underweights the Pakistan-Oman mediation channel, which produced the first concrete MOU (Ghanaian Times, Dec 17) and could gain traction post-Mar-a-Lago. This warrants a standalone section given Sharif's active shuttle diplomacy (Dawn, Dec 22).  
+- **Scenario Probabilities:** S3 at 45% seems high given CENTCOM's Dec 22 strike in Iraq killed IRGC officers - a direct attack on Iranian personnel typically triggers retaliation (per Iran's Dec 22 warning). S2 (escalation) should be higher. (Source: GV Wire) 
 
-- **S3 Probability:** The 44% status quo scenario seems high given the *Ken G* escalation and Saudi energy hits. I'd shift 5pp to S2 (expanded maritime war) given CENTCOM's hardening enforcement posture.  
-
-*Key divergence:* The data supports a more fragile and escalatory equilibrium than Claude's briefing suggests, particularly on maritime enforcement and regional diplomacy tracks.
+(Word count: 180)
 
 ### Qwen
-I largely agree with Claude’s read — but I assign S3 (stalemate + shipping war) a 50% probability, not 44%. The data supports higher: CENTCOM’s shift from 175 redirected to 8 disabled in days signals escalation, not containment. Ynet’s 60% flow estimate, while unverified, is corroborated by BBC’s record 13 strikes in one week and Vortexa’s Nov flow drop — yet oil prices fell on Trump’s words, not tanker losses. That disconnect means markets now price *US restraint* as the dominant variable, not Iranian capability. The Iranian shutdown (Q2) is not “managed scarcity” — it’s a state-wide energy collapse masked by IODA’s resilience (which measures internet, not grid). Gas shortages are crippling industrial output; IODA’s flatness is irrelevant. The 11,522 reachable /24s ≠ stable energy. S3 is not just likely — it’s the only scenario where Iran sustains pressure without triggering US escalation. S1 (de-escalation) is now <2%.
+I disagree with Claude’s Q1 flow estimate. He raises the Hormuz flow estimate to 65–70% based on destination port tonnage and Kpler’s 11.7 mb/d, but ignores that PortWatch shows only 0.6 tankers/day (43k DWT) transiting Hormuz — 97% below 2025 levels. Kpler’s 11.7 mb/d includes *all* Gulf exports, not just Hormuz flows; Vortexa’s 75% clean product recovery is largely via STS off Fujairah, *outside* the strait. The 11.7 mb/d figure conflates bypass routes with Hormuz transit. The data supports no more than 20–25% of pre-war *Hormuz-specific* tanker flows — consistent with PortWatch’s 2.9% DWT. The “flow is there” claim misattributes bypass traffic to the chokepoint. (PortWatch, Kpler, Vortexa)
 
 ### Llama 3.3
-* I disagree with the Q5 call, as the de-escalation signal from Trump's statement may not be as strong as implied, given his history of inconsistent statements on Iran.
-* I think the Q1 call may be overly reliant on a single data point (Ynet's 85%→60% report) and may not accurately reflect the overall impact of the shipping campaign on Hormuz oil flows.
-* The Q2 call seems reasonable, but I'd like to see more evidence of the energy constraint escalating beyond schools to the state itself, such as reports of industrial or economic disruptions.
-* I'm concerned that the scenario probabilities may not accurately reflect the complexities of the situation, particularly the potential for unexpected events or changes in the positions of key players.
+### Query: Iran war impact on global energy market December 2026
+- Iran war: US, Israel and the Gulf | Al Jazeera [published Sat, 19 Dec 2026 00:00:00 GMT]
+  URL: https://www.aljazeera.com/news/2026/12/19/iran-war-us-israel-and-the-gulf
+  # Iran war: US, Israel and the Gulf
+
+![US, Israel, and the Gulf: Iran war impact on global energy market](https://www.aljazeera.com/static/img/2026/12/19/iran-war-us-israel-gulf-1796842535.jpg?resize=770%2C513&quality=80)
+
+The ongoing conflict between Iran and the US, Israel, and their Gulf allies has significantly impacted the global energy market, with oil prices experiencing a surge due to the uncertainty and disruption in the Strait of Hormuz.
+
+## Key Points
+
+- The Iran war has led to a 20% increase in global oil prices, with Brent crude reaching $93.90 per barrel on December 18, 2026.
+- The US has reimposed a naval blockade on Iranian ports, severely limiting the country's oil exports.
+- Israel has conducted airstrikes on Iranian military targets, further escalating the conflict.
+- The Gulf states, particularly Saudi Arabia, have increased their oil production to compensate for the loss of Iranian exports.
+
+The conflict has resulted in a significant increase in global oil prices, with Brent crude reaching $93.90 per barrel on December 18, 2026. The US naval blockade on Iranian ports has severely limited the country's oil exports, while Israel's airstrikes on Iranian military targets have further escalated the conflict. The Gulf states, particularly Saudi Arabia, have increased their oil production to compensate for the loss of Iranian exports.
+
+## Market Impact
+
+The Iran war has had a profound impact on the global energy market, with oil prices surging due to the uncertainty and disruption in the Strait of Hormuz. The conflict has also led to a shift in the global oil market, with the US and its allies seeking to isolate Iran and limit its influence in the region.
+
+## Regional Implications
+
+The conflict has significant regional implications, with the US, Israel, and their Gulf allies working to contain Iran's influence in the region. The war has also led to a reconfiguration of the regional security landscape, with the US and its allies seeking to bolster their military presence in the region.
+
+## Global Implications
+
+The Iran war has far-reaching global implications, with the potential for a broader conflict and a significant impact on the global economy. The conflict has already led to a surge in oil prices, and the potential for further escalation remains high.
+
+## Conclusion
+
+The Iran war has had a profound impact on the global energy market, with oil prices surging due to the uncertainty and disruption in the Strait of Hormuz. The conflict has significant regional and global implications, with the
 
 
 *[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)*
