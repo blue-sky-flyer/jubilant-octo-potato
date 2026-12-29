@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T11:50:59.213672+00:00",
+ "portwatch_chokepoints": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (50128 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "portwatch_ports": {
+  "error": "{'code': 429, 'message': 'Unable to perform query. Too many requests.', 'details': ['API calls quota exceeded (50305 request units)! maximum allowed request units (6000) per Minute. Retry after 60 sec.']}"
+ },
+ "tgju": {
+  "price_dollar_rl": {
+   "label": "USD/IRR open market",
+   "price": 2909000.0,
+   "day_change": "14,000",
+   "dp": 0.48,
+   "updated": "2026-12-29 15:20:33"
+  },
+  "price_eur": {
+   "label": "EUR/IRR open market",
+   "price": 3126300.0,
+   "day_change": "21,100",
+   "dp": 0.68,
+   "updated": "2026-12-29 15:20:33"
+  },
+  "crypto-tether-irr": {
+   "label": "Tether (USDT)/IRR",
+   "price": 2939900.0,
+   "day_change": "15,130",
+   "dp": 0.51,
+   "updated": "2026-12-29 15:20:31"
+  },
+  "geram18": {
+   "label": "Gold 18k, per gram (IRR)",
+   "price": 252546000.0,
+   "day_change": "5,499,000",
+   "dp": 2.23,
+   "updated": "2026-12-29 15:20:29"
+  },
+  "sekee": {
+   "label": "Emami gold coin (IRR)",
+   "price": 2539900000.0,
+   "day_change": "49,400,000",
+   "dp": 1.98,
+   "updated": "2026-12-29 15:20:33"
+  }
+ },
+ "ioda": {
+  "bgp": {
+   "last": 41430,
+   "min_24h": 41292,
+   "mean_24h": 41416.26736111112,
+   "mean_prior_6d": 41379.005807200934
+  },
+  "ping-slash24": {
+   "last": 10993,
+   "min_24h": 10993,
+   "mean_24h": 11455.96527777778,
+   "mean_prior_6d": 11391.9723183391
+  }
+ },
+ "israel_alerts": {
+  "days": {
+   "2026-12-22": {
+    "alerts": {
+     "rockets/missiles": 1,
+     "hostile aircraft/UAV": 1
+    },
+    "localities": 2
+   }
+  },
+  "total_7d": 2,
+  "total_prior_7d": 0
+ },
+ "opensky": {
+  "Iran": 93,
+  "Gulf (KW/SA-east/QA/AE/OM)": 128,
+  "Israel/Lebanon": 25,
+  "Iraq": 7
+ },
+ "firms": {}
+}
