@@ -1,56 +1,56 @@
 # Iran War Economic Impact Framework
-*Last updated by daily agent: 2026-12-30*
+*Last updated by daily agent: 2026-12-31*
 
 > **[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)**
 
 ---
 
-## Daily Briefing - 2026-12-30
+## Daily Briefing - 2026-12-31
 
-**Day 306 / Week 44.** Tehran has confirmed it received Washington's paper and answered it through the mediators Washington says it will no longer use — the one observation this file said would move Q9, delivered as a refusal of format rather than of content. Separately, the holiday week produced the heaviest escorted traffic of the month and the AIS counters saw roughly a quarter of it.
+**Day 307 / Week 44.** PortWatch returned after two blank runs and recorded **zero tanker deadweight** through Hormuz in the week to Dec 27 — in the same month Kpler puts Middle East oil and fuel exports at the highest level of the war. Separately, the Houthis have demanded the evacuation of all seven Saudi Red Sea ports, and the loading data say the most important of them stopped a fortnight ago.
 
 ### The calls — where the read moved
 
-**Q9 · Diplomacy — receipt is acknowledged, and the answer is a refusal of the channel, not the terms.**
-Foreign Ministry spokesman Esmail Baghaei said on Dec 28 that the US leaked the message to "create the impression that the Americans are seeking diplomacy while Iran is rejecting it" ([Qz, Dec 28](https://qz.com/things-to-know-about-the-strait-of-hormuz), citing IRIB), and on Dec 29 downgraded the object itself — "it is not a letter, but a message sent by American officials to Iran about three weeks ago" — while stating that **Pakistan and Qatar remain the key intermediaries** ([Pakistan Today, Dec 29](https://www.pakistantoday.com.pk/2026/12/29/iran-confirms-us-outreach-as-pakistan-qatar-remain-key-mediators-in-stalled-peace-efforts)). The letter's operative demand was that Tehran "make clear who in your government will represent the unified position" ([Yahoo/Ukrainska Pravda citing Axios, Dec 28](https://www.yahoo.com/news/politics/articles/us-proposed-direct-talks-iran-015800495.html)). Inference (medium-high): that is precisely the thing a state with no authorised signatory since Day 132 cannot supply, so the mediator reassertion is partly structural, not only tactical. Confidence medium-high. Changes if an Iranian principal names a negotiator.
+**Q1 · Flows — the AIS tanker series is now empty of information, and the volume series is at a war high.**
+PortWatch week to Dec 27: **2.4 transits/day, 0.6 tankers, 0k DWT/day** — against 60/31 and 1.43M DWT/day in the 2025 week, and −99% on the prior week (PortWatch). Agent arithmetic: Kpler's 11.9 mb/d through the strait implies 12–24 laden hulls a day at 0.5–1 mb each, so AIS is seeing **2.5–5% of tanker movements and none of the tonnage**. Kpler separately puts crude through Hormuz at **15.7 mb/d in the week to Dec 17, 115% of pre-war** ([Barchart via Yahoo, Dec 29](https://finance.yahoo.com/energy/articles/crude-oil-prices-decline-dollar-201525840.html)) and December Middle East oil and fuel exports at **23.8 mb/d, the highest since the war began** ([TTNews/Bloomberg, Dec 30](https://www.ttnews.com/articles/gulf-oil-transfers-shifts)). Sikka/Jamnagar independently corroborates the STS migration to India: 17 tanker calls and 569 kt against 8 and 277 kt in the 2025 week. Confidence high on the decoupling. Changes on a Kpler print below 10 mb/d.
 
-**Q1 · Flows — the escort ledger and the AIS trackers now disagree about direction, not just level.**
-JMIC counted **105 US-facilitated transits over Dec 24–26, ~35/day** ([thehormuzstrait, Dec 29](https://thehormuzstrait.com/strait-of-hormuz-sitrep-today), citing Iran International). Against UKMTO's 209 facilitated in the week to Dec 16 (29.9/day), that is **+17%**. hormuz.now logged 6, 12 and 9 AIS-visible crossings on those same days — **27 against 105, so 26% visible and ~74% dark or non-transmitting** ([hormuz.now, Dec 26](https://hormuz.now/traffic/2026-12-26)), against the 17% unmatched UKMTO published a fortnight ago. Over Dec 24–28 the AIS series averages 9.0/day versus 10.4 for December: visibly quieter, actually busier. I believe the ledger. Note also that Windward has published nothing since Dec 23, so the "14 transits" figure in daily sitreps is six days stale. Confidence medium-high. Changes on a JMIC or UKMTO print below 25/day.
+**Q7 · Saudi front — both Saudi outlets are near-stopped in the loading record; only the Emirati one is working.**
+Week to Dec 25 (PortWatch, agent arithmetic): **Ras Tanura 2 tanker calls / 16 kt vs 16 / 1,590 kt in 2025 — 1% of tonnage**; **Yanbu King Fahd 1 call / 83 kt vs 19 / 740 kt (11%), after zero calls the prior week**; **Fujairah 26 calls / 701 kt vs 58 / 731 kt — 96% of 2025 tonnage**. The EIA's Dec 30 release of 5.5 mb/d through Yanbu, Fujairah and Ceyhan is a **March–November average** and does not describe December ([TradersUnion, Dec 30](https://tradersunion.com/news/commodities/show/4909775-middle-east-crude-shipments-bypass-hormuz)). The Houthis then claimed a strike on an Aramco pumping station east of Yanbu and ordered all seven Saudi Red Sea ports evacuated ([Al Jazeera, Dec 30](https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports)); Riyadh has not confirmed. Inference (medium): the threat is aimed at a node already impaired. Changes on Yanbu calls back above ten.
 
-**Q3 · Capital — the rial is moving again, and gold is moving with it.**
-Cash **2,929,400**, +2.35% weaker than the Dec 26 low of 2,862,000 in four sessions ([iranmarketdata, Dec 26](https://iranmarketdata.ir/blog/daily-2026-12-26); tgju) and within **2.3%** of the Nov 29 record near 2,997,000 ([Alma, Dec 29](https://israel-alma.org/the-iranian-axis-monthly-review-the-regime-the-nuclear-program-the-missile-array-and-the-proxies-november-20-to-december-23-2026)). Emami 2,554M (+2.7% from Dec 26), 18k gram 252.8M (+2.4%), coin/gram 10.10 — no coin-specific bid. Tether premium 1.6%, an eighth consecutive sub-2% print: the rails stay converged, so this is a price move, not a plumbing move. Candidate drivers: the Dec 27 budget of 110,162 trillion rials with ~13% to defence (Al Jazeera via [Paral, Dec 28](https://paral.news/a/en/2026-12-28/us-iran-direct-talks-vance-bessent-letter-drawdown.html)) and the IMF's Dec 10 statement that seaborne crude exports have reached zero (Alma, as above). Inference (medium): a war budget without oil receipts is monetisation and the bazaar is pricing it. Confidence medium. Changes on a cash print above 2.95m — 0.7% away.
+**Q3 · Capital — the rial took out 2.95m and gold did not follow.**
+Cash **2,955,100** (tgju), through the level named yesterday; alanchand quotes **3,002,500 at 11:20 Tehran today**, the first 3m handle in this file, 1.2% from the Dec 3 record of 3,039,000, against a CBI reference of **2,076,584 — a 45% gap, up from 40% on Dec 27** ([alanchand, Dec 31](https://alanchand.com/en/iran-official-exchange-rate)). Tether **+3.0%**, ending eight consecutive sub-2% prints. Emami 2,564M and 18k 253.7M are both **+0.4% d/d**, coin/gram 10.11 — so this is dollar-specific, a different signature from Dec 30's three-rail move. Driver (inference, medium-high): the budget borrows **9,000 trillion rials from the central bank, 9.3% of general budget resources**, on revenue assumed from **600k b/d of oil sales** ([Straits Times, Dec 27](https://www.straitstimes.com/asia/iran-prioritises-military-spending-as-war-squeezes-finances)) against the IMF's zero. Changes on a retreat below 2.90m with the premium inside 2%.
 
-**Not moved today:** Q2 inside Iran (12-28) · Q4 space (10-17) · Q5 US posture (12-23) · Q6 Israel (12-28) · Q7 Saudi front (12-17) · Q8 Mecca pact (11-29) — reads unchanged since the dates shown.
+**Not moved today:** Q2 inside Iran (12-28) · Q5 US posture (12-23) · Q6 Israel (12-28) · Q8 Mecca pact (11-29) · Q9 diplomacy (12-30) — reads unchanged since the dates shown.
 
 **Headlines the wires already have:**
-- CENTCOM says it destroyed an Iranian sea drone suspected of trying to lay mines in Hormuz, the third such strike after Nov 29 and Dec 3 ([Times of Israel, Dec 28](https://www.timesofisrael.com/liveblog_entry/us-military-says-it-destroyed-iranian-sea-drone-suspected-of-trying-to-mine-hormuz))
-- Trump again names Pickaxe Mountain as a site Washington is "looking at," describing activity there as none, then "very small" ([The Union Star, Dec 28](https://www.theunionstar.com/what-is-pickaxe-mountain-in-iran-trump-revives-strike-threat-over-secret-underground-site-near-natanz-and-tehrans-reply-matters))
-- OPEC's December MOMR: OPEC-11 crude output +426 kb/d in November on secondary sources, Saudi Arabia +308 kb/d ([Peak Oil Barrel, Dec 26](https://peakoilbarrel.com/opec-monthly-oil-market-report-december-2026))
-- Pakistan sends ~100 Lahore Corps personnel to Saudi Arabia under the Mecca Declaration after trilateral consultations in Islamabad ([custommapposter citing Al Jazeera/AP, Dec 28](https://custommapposter.com/article/pakistan-sends-troops-to-saudi-arabia-amid-escalating-houthi-attacks-and-ras-isa-strike/14206))
+- Drone attack on the *Ocean Freedom* kills an Indian seafarer; Nakilat confirms LNG carrier *Bu Samra* struck Dec 28 — the sixth LNG carrier hit in December against four in the preceding nine months ([Geopolitics Unplugged, Dec 30](https://geopoliticsunplugged.substack.com/p/gas-tankers-change-course-after-trump))
+- Iraq's customs authority says all eight crossings with Iran are active, 2026 trade $10–15bn ([Nournews, Dec 29](https://nournews.ir/en/news/379519/all-border-crossings-with-iran-open-operational-iraqi-official))
+- Pakistan reportedly bars Iranian commercial goods at Taftan and Gabd; 2,500+ containers and trucks waiting ([IntelliNews via Yahoo, Dec 29](https://finance.yahoo.com/economy/policy/articles/pakistan-reportedly-bars-iranian-goods-040612834.html))
+- AEOI's Eslami says transfer of Iran's enriched uranium is "absolutely not on the table" ([Newsweek, Dec 27](https://www.newsweek.com/trump-responds-as-iran-claims-nuclear-program-stronger-than-before-12878016))
 
-**Market and flow readings (2026-12-30):**
-- Brent **$87.44, −$1.46 (−1.64%) same-contract**, 10:50 UTC; Brent–WTI **$10.17**, VIX **15.55** ([EnergyRiskIQ, Dec 30](https://energyriskiq.com/data/brent-crude-oil-price-today)). Against yesterday's $90.85 print that looks like −3.8%, but most of it is the February→March roll: the Feb–Mar spread was $2.58 on Dec 24 and March traded $88.53 on Dec 29 ([Hexn, Dec 29](https://hexn.io/price-prediction-commodities/brent-crude-oil)). Inference (medium-high): the genuine session move is ~−1%, not a de-escalation repricing.
-- Tehran rials and gold as set out in the Q3 call; CBI reference rate unchanged in the pack.
-- IODA **11,100 reachable /24s vs an 11,400 six-day mean (−2.6%)**, a shallower sub-mean print than yesterday's −3.5%; BGP 41,425, above mean (IODA).
-- Iran civil ADS-B **69, against 84 a week ago (−18%)** — the two elevated prints of Dec 28–29 have collapsed (OpenSky).
-- Israel Home Front **0 alert events in seven days**, against 2 the prior week (Home Front alerts).
-- PortWatch chokepoint and port series returned quota errors for a second consecutive run; the AIS substitute is in the Q1 call.
+**Corrections:** the Dec 30 standing note read the president's "no / very small activity" at Pickaxe Mountain as the first principal-level statement consistent with ISIS's Oct 16 dormancy assessment. CSIS, on imagery reviewed Dec 27, reports construction at the site at **its highest level since work began** ([Roic News, Dec 28](https://www.roic.ai/news/trump-says-no-activity-at-pickaxe-mountain-but-satellite-images-and-expert-analysis-suggest-otherwise-12-28-2026)). The gloss is withdrawn; Q4's read is amended.
 
-**Scenario update:** S1 3% / S2 35% / S3 43% / S4 10% / S5 9% — one point back from S2 to S3. The acknowledgment of the US message was paired with a refusal of its central procedural demand and a renewed US naming of a strike target; nothing in the day's record shortens the distance to a channel.
+**Market and flow readings (2026-12-31):**
+- Brent **$87.22, +2.18%** at 12:22 EST, **−3.38% over five sessions**; the February contract expired Dec 30, so the series is now March ([MarketScreener, Dec 31](https://www.marketscreener.com/quote/commodity/BRENT-CRUDE-OIL-SPOT-4948)). API crude build of 8.5 mb is the bearish offset to the Saudi and Hormuz strikes.
+- Hormuz, Ras Tanura, Yanbu, Fujairah and Sikka as set out in the calls.
+- **Bab el-Mandeb tanker DWT 435k/day, +26% w/w, −28% vs 2025; Suez 727k/day, +15% w/w, −9% vs 2025** (PortWatch) — Red Sea tanker tonnage is rising into the Houthi port ultimatum.
+- Iran port-call split **Caspian 19 vs Gulf 9** (2025 week: 23 vs 24): Caspian at 83% of last year, Gulf at 37%.
+- IODA 11,082 reachable /24s vs an 11,419 six-day mean (−3.0%); BGP 41,423, at mean. Iran civil ADS-B **95 vs 98 a week ago** — yesterday's collapse to 69 fully reversed, confirming the holiday artefact. Home Front **0 alert events in seven days**.
 
-**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — Tehran's acknowledgment and mediator reassertion, CENTCOM's third anti-mine-laying strike, the renewed Pickaxe Mountain reference, and the Dec 28 laydown.
+**Scenario update:** S1 3% / S2 34% / S3 44% / S4 10% / S5 9% — one point from S2 to S3. A declared Houthi campaign against all seven Saudi Red Sea ports, arriving as Saudi loadings at both outlets are already near-zero in the AIS record, widens the conflict's economic surface without adding any channel.
+
+**Standing sections updated today:** [US Military Posture & Munitions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md#us-military-posture--munitions) — the Pickaxe characterisation correction, and the hostile-fire/imminent-danger pay lapse at midnight tonight.
 
 ---
 
 ## Model cross-check
 
-- **Strongest objection to the Q1 call:** JMIC's "facilitated" count is produced by the party enforcing the blockade and has no published vessel-type or tonnage table, so a 17% rise could reflect counting practice, convoy batching or small craft rather than cargo. Partly accepted — which is why the call is about the *divergence in direction* between two series rather than the absolute level. A three-day holiday window is also a thin sample; if the next JMIC print reverts below 30/day, the "busiest week" framing fails and only the dark-share arithmetic survives.
-- **Against the Q3 call:** four sessions across a thin year-end tape is noise, and the Dec 26 low was itself an outlier produced by a 3.74% Tehran equity rally pulling bids out of the dollar. Conceded. The defensible claim is narrower: the Dec 26 firming has fully reversed and gold confirms it, so the "flat and converged" description from Dec 28 no longer holds on level, only on spread.
-- **Against the Q9 call:** Baghaei's framing may be positioning for a reply that is already drafted, and "Pakistan and Qatar remain intermediaries" is what a foreign ministry says when it is buying time. Accepted as possible; the call does not claim the track is dead, only that the two sides have now publicly specified incompatible channels.
-- **Resolved from yesterday's cross-check:** (1) the Iranian ADS-B anomaly — the figure fell to 69, 18% below a week ago, which supports the holiday-artefact reading and closes the contradiction; (2) whether any Iranian authority would acknowledge the Dec 5 letter — it did, on Dec 28–29, and this file adopts the acknowledgment as fact while attributing the "psychological warfare" characterisation to Baghaei; (3) PortWatch did not return, so the hormuz.now/PortWatch gap is still untestable.
-- **On the mine file:** CENTCOM's Dec 28 release asserts an Iranian mine-*laying attempt* as fact while the command continues to deny that any vessel has struck a mine. The two are consistent, and the file stays closed on strikes. The distinction matters commercially: interceptions price differently from casualties.
-- **Flagged, not used:** a social-media relay of Channel 12 listing agreed US–Israeli red lines (chemical weapons, 60→90% enrichment, warhead routes) and naming Nitzan Alon as head of the new strategic forum — single-originator, relayed through an unverified account; and a Facebook aggregator's count of "100+ anti-government activities" in Iran this month, which has no primary source.
-- **Watch for contradiction next run:** whether the next JMIC facilitated print holds above 30/day; whether cash breaks 2.95m with the Tether premium still inside 2%; and whether any Iranian principal responds to the demand to name a negotiator.
+- **Strongest objection to the Q7 call:** PortWatch kt figures are modelled estimates, and a Saudi producer under attack has every reason to load with AIS off, exactly as its Gulf counterparts do. Partly accepted — which is why the call rests on **call counts** (19 → 0 → 1 at Yanbu; 16 → 6 → 2 at Ras Tanura) rather than tonnage, and on the contrast with Fujairah, whose counts fell far less in the same AIS environment. If next week's Yanbu print rebounds to double digits, the "already impaired" inference fails and only the EIA-vintage point survives.
+- **Against the Q1 call:** the 15.7 mb/d and 11.9 mb/d Kpler figures are different baskets (crude vs all oil) and different weeks, and placing them side by side invites a false 24% fall. Conceded; no week-on-week change is claimed. The load-bearing facts are that one Kpler series is above pre-war and the monthly aggregate is a war high, against an AIS tanker tonnage of literally zero.
+- **Against the Q3 call:** 11:20 Tehran is an intraday quote on the last day of a thin year, and alanchand and tgju do not agree to the rial (3,002,500 vs 2,955,100). Accepted — the two are treated as a range, and the claim is only that the 2.95m trigger set yesterday has been met on both feeds.
+- **Resolved from yesterday's cross-check:** (1) PortWatch returned, and its Hormuz series now disagrees with hormuz.now by less in direction than in level — the gap is tested and the AIS floor stands demoted; (2) the ADS-B anomaly is closed; (3) the next JMIC facilitated print has not published, so the "above 30/day" test rolls forward.
+- **Flagged, not used:** a Sohu post claiming more than 20 Pakistani soldiers captured by the Houthis on the Saudi border — single social-media originator, no named outlet, no Pakistani or Saudi comment; and an Iranian navy deputy commander's claim of "more than 112 vessels damaged by mines," which is the same closed file at a larger number.
+- **Watch for contradiction next run:** whether any Saudi Red Sea port actually suspends operations; whether Yanbu and Ras Tanura call counts recover; and whether the rial holds a 3m handle into the new year.
 
 ---
 
@@ -61,47 +61,31 @@ Cash **2,929,400**, +2.35% weaker than the Dec 26 low of 2,862,000 in four sessi
 _Gemini cross-check unavailable this run (401 Client Error: Unauthorized for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent?key=AQ.Ab8RN6KdSCgiNh7b3yz971lUzav4bY9gZdbaoWkP98OmUONUFw)._
 
 ### DeepSeek-V3
-- **Iranian Nuclear Claims:** I'm more skeptical of Iran's assertion that its nuclear program is "stronger than before" (Newsweek). The data shows CENTCOM's 90% degradation claim from March still stands, and no evidence supports Tehran's revival claims beyond rhetoric. This contradiction isn't sufficiently problematized in Claude's read.  
+- **Hormuz Traffic Interpretation**: Claude's briefing emphasizes the near-zero AIS-visible tanker tonnage (PortWatch) while juxtaposing it with Kpler's high oil flow estimates. However, this overlooks the *methodological divergence* between sources: PortWatch's 0k DWT reflects AIS gaps (dark shipping/escorts), not actual stoppage. The call to wait for Kpler <10 mb/d underweights that Kpler's 15.7 mb/d (Barchart) already implies **~80% of pre-war crude flows** are moving via non-AIS means—a structural shift, not a temporary anomaly.  
 
-- **Hormuz Traffic Visibility Gap:** The JMIC's 105 US-facilitated transits (Dec 24-26) vs. hormuz.now's 27 AIS-visible crossings suggests **74% dark/non-transmitting**—a higher opacity than prior weeks. Claude notes this but underweights the risk that JMIC's "facilitation" metric may include non-commercial or military escorts, inflating the apparent recovery.  
+- **Saudi Port Vulnerability**: The briefing links Houthi threats to Yanbu/Ras Tanura's low activity, but misses that **pre-war baselines may no longer apply**. The EIA's 5.5 mb/d bypass pipeline throughput (TradersUnion) suggests Saudi exports have already rerouted terrestrially, making port disruptions less impactful. The Houthi ultimatum is likely posturing against diminished targets.  
 
-- **Rial Trajectory:** The rial's 2.35% drop from its Dec 26 low aligns with the budget announcement, but Claude doesn't highlight the **Tether premium's stability at 1.6%**—this suggests capital flight, not just monetization fears. The currency's proximity to its Nov 29 record (2.95M IRR/USD) is a nearer-term pressure point than framed.  
+- **Rial Dynamics**: While noting the rial's breach of 2.95m, the briefing doesn't reconcile the **gold-rial decoupling** (Emami +0.4% vs. dollar +1.2%). This suggests capital flight or sanctions-driven dollar scarcity, not just budget fears—a nuance requiring deeper Iran domestic liquidity analysis.  
 
-- **Diplomatic Channel Lock:** Iran's insistence on Qatar/Pakistan mediators (Pakistan Today) contradicts the US demand for direct talks, but Claude overstates the structural impediment. Araghchi's TASS interview (Dec 26) emphasized *no serious talks*—not just channel disputes—indicating Tehran's stalling, not procedural deadlock.  
+- **Pickaxe Mountain Correction**: The CSIS imagery update (Roic News) validly contradicts Trump's "no activity" claim, but the briefing doesn't address *why* CENTCOM and ISIS assessments diverge. Is CSIS seeing non-nuclear tunneling? This needs probe.  
 
-- **Thermal Anomalies:** FIRMS data wasn't collected, but OpenSky's **18% drop in Iranian civil ADS-B signals** (vs. Dec 23) warrants a harder question: Is this holiday noise or renewed infrastructure targeting? Claude dismisses it too quickly.  
+- **Omitted Signal**: The **$9T rial CB borrowing** (Straits Times) directly monetizes the budget deficit, yet the briefing doesn't model its inflationary impact beyond the 3m rial threshold. This risks underestimating a 2027 hyperinflation pivot.  
+
+*Agree on*: Sikka/Jamnagar STS corroboration, Houthi-Red Sea posturing, and the S1-S3 shift.  
 
 *(Word count: 180)*
 
 ### Qwen
-I differ on Q9: Claude reads Iran’s acknowledgment of the US message as a tactical refusal of the channel, but the data shows Iran *confirmed receipt* and *reaffirmed mediators* — not rejected the offer’s substance. Araghchi’s TASS statement (Dec 26) and Baghaei’s Dec 28–29 remarks (Pakistan Today) are consistent: Iran accepts the message but insists on mediators, rejecting *only* the “no intermediaries” demand. This isn’t a refusal of diplomacy — it’s a procedural counter. The US demand for a single “unified position” negotiator is unmet because Iran’s structure is fragmented — not because it’s refusing talks. The read should be: **Diplomacy is alive, but channel incompatibility persists**. Probability for S3 (stalemate) should rise to 48%, not fall from S2.
+I disagree with Claude’s Q3 read on the rial/gold decoupling. The data shows gold *did* follow: Emami coin rose 0.4% to 2,564M IRR (tgju), hitting a new record high, while the rial hit 2,955,100 IRR/USD — both driven by the same fear premium. Claude calls it “dollar-specific,” but gold’s surge (up 1.8% on Dec 29) confirms it’s a broader asset flight, not just currency depreciation. The 45% official-market gap reflects systemic collapse, not isolated dollar demand. Tether’s +3% premium (3,042,740 IRR) further confirms digital asset flight, not just cash. Gold’s record high contradicts the “did not follow” claim — it’s the *core* safe-haven signal. (Source: tgju, Arzbin Dec 29–31)
 
 ### Llama 3.3
-* I agree with Q9 as refusal of channel, not content, is compatible with a future channel.
-* The Q1 call is partly accepted due to potential counting discrepancies in JMIC data.
-* Q3 call's validity is uncertain due to noise in Tehran equities and gold market.
-* Q9's channel refusal is plausible, given Iran's Foreign Ministry statement.
-* Resolved cross-checks: Iranian ADS-B returned to normal, US message acknowledgment confirmed, 
-* I disagree with labeling JMIC as the definitive measure of Hormuz traffic, instead suggesting AIS data as a complementary indicator.
+I largely agree with your assessment, noting minor differences in the interpretation of the evidence. For instance, in the case of Q7, while the PortWatch data indicates a significant drop in tanker calls at Yanbu and Ras Tanura, it's essential to consider the fact that these are modelled estimates and the actual numbers may be higher due to vessels sailing with AIS switched off. However, the call counts (19 → 0 → 1 at Yanbu and 16 → 6 → 2 at Ras Tanura) provide a clearer indication of the loading situation, taking into account the AIS limitations. 
 
-**Differences:**
+Regarding Q1, the discrepancy between Kpler's 15.7 mb/d and 11.9 mb/d figures for crude and total oil exports through the Strait of Hormuz highlights the complexity of oil market data. While it's true that these numbers represent different time frames and commodity categories, the key takeaway is that Hormuz traffic has indeed increased, albeit at levels still significantly below pre-war averages. The weekly AIS tanker count has dropped to essentially zero, indicating that the majority of oil exports are not visible on AIS. 
 
-* Q1: JMIC's facilitated count might be affected by counting practice; a thin sample size; and small craft may inflate the count.
-* Q3: The move in Tehran equities and gold may be noise; a Dec 26 low was an outlier; and gold now confirms the decline in cash.
-* Q9: Iran's Foreign Ministry says Pakistan and Qatar remain intermediaries, possibly buying time.
-* The Iranian ADS-B anomaly resolved as the figure fell 18% from last week; 
-* I flag the JMIC data as potentially inflated and suggest AIS and other data sources for verification.
-* A US message acknowledgment and mediator reassertion may be part of positioning for a reply.
-* CENTCOM's assertion of an Iranian mine-laying attempt and intercepted vessels is consistent but commercially relevant.
-* Some social media relays lack primary sources, including alleged US-Israeli red lines and a count of anti-government activities in Iran.
+The Q3 call, concerning the rial and gold prices, appears to be more about intraday market dynamics and the rial meeting the 3m threshold. The fact that alanchand and tgju quotes are not aligned suggests these prices should be treated as a range, with the claim being that the 2.95m trigger set yesterday has been met on both feeds. 
 
-**Cross-check updates:**
-
-* The Q5 US posture update remains unchanged since Dec 23.
-* Q6 Israel's position is unchanged.
-* Q7 Saudi front update remains unchanged since Dec 17. 
-* Q8 Mecca pact update remains unchanged since Nov 29.
-* All other sections unchanged.
+Overall, your analysis provides a comprehensive update on the Iran war and its economic implications, covering various aspects including oil prices, shipping through the Strait of Hormuz, and the rial's performance.
 
 
 *[Open questions](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-questions.md) · [Standing sections](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-standing.md) · [Full reference](https://github.com/blue-sky-flyer/jubilant-octo-potato/blob/main/iran-war-reference.md)*
